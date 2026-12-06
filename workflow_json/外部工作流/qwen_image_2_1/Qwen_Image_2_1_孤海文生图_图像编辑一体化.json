@@ -1,8 +1,8 @@
 {
   "id": "6fe86e65-be02-4cdf-b20b-76b79586910b",
   "revision": 0,
-  "last_node_id": 199,
-  "last_link_id": 376,
+  "last_node_id": 203,
+  "last_link_id": 382,
   "nodes": [
     {
       "id": 4,
@@ -134,7 +134,7 @@
         26
       ],
       "flags": {},
-      "order": 24,
+      "order": 27,
       "mode": 0,
       "inputs": [
         {
@@ -178,7 +178,7 @@
         26
       ],
       "flags": {},
-      "order": 17,
+      "order": 20,
       "mode": 0,
       "inputs": [
         {
@@ -220,7 +220,7 @@
         26
       ],
       "flags": {},
-      "order": 16,
+      "order": 19,
       "mode": 0,
       "inputs": [
         {
@@ -262,7 +262,7 @@
         26
       ],
       "flags": {},
-      "order": 13,
+      "order": 16,
       "mode": 0,
       "inputs": [
         {
@@ -304,7 +304,7 @@
         26
       ],
       "flags": {},
-      "order": 14,
+      "order": 17,
       "mode": 0,
       "inputs": [
         {
@@ -346,7 +346,7 @@
         26
       ],
       "flags": {},
-      "order": 15,
+      "order": 18,
       "mode": 0,
       "inputs": [
         {
@@ -380,18 +380,18 @@
       "id": 105,
       "type": "SetNode",
       "pos": [
-        680,
-        2130
+        978.2930938426812,
+        1912.2088663862532
       ],
       "size": [
         210,
         60
       ],
       "flags": {
-        "collapsed": true,
+        "collapsed": false,
         "disabled": false
       },
-      "order": 19,
+      "order": 22,
       "mode": 0,
       "inputs": [
         {
@@ -434,8 +434,8 @@
       "id": 16,
       "type": "VAEDecode",
       "pos": [
-        3298.1150641742015,
-        2198.115159085371
+        3418.6390191463533,
+        2597.557445833073
       ],
       "size": [
         270,
@@ -517,12 +517,12 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        "qwen3.5_9b_int8_convrot.safetensors",
+        "qwen3vl_8b_bf16.safetensors",
         "qwen_image",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_8b_bf16.safetensors",
         "type": "qwen_image",
         "device": "default"
       }
@@ -582,7 +582,7 @@
         26
       ],
       "flags": {},
-      "order": 23,
+      "order": 26,
       "mode": 0,
       "inputs": [
         {
@@ -736,15 +736,17 @@
       "id": 170,
       "type": "GoohaiRouteBlocker",
       "pos": [
-        2720,
-        2090
+        2867.6588340334883,
+        2107.7306324358324
       ],
       "size": [
         280,
         90
       ],
-      "flags": {},
-      "order": 26,
+      "flags": {
+        "collapsed": true
+      },
+      "order": 29,
       "mode": 0,
       "inputs": [
         {
@@ -810,15 +812,15 @@
       "id": 118,
       "type": "TextEncodeQwenImage21GH",
       "pos": [
-        3010,
-        2100
+        2924.4510083697705,
+        2193.828102618255
       ],
       "size": [
         280,
         480
       ],
       "flags": {},
-      "order": 27,
+      "order": 30,
       "mode": 0,
       "inputs": [
         {
@@ -897,7 +899,7 @@
           "widget": {
             "name": "prompt"
           },
-          "link": 367
+          "link": 381
         },
         {
           "label": "negative_prompt",
@@ -1027,7 +1029,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 18,
+      "order": 21,
       "mode": 0,
       "inputs": [
         {
@@ -1167,10 +1169,10 @@
         }
       },
       "widgets_values": [
-        "原始比例",
+        "9:16",
         "总像素",
         1536,
-        2,
+        1,
         1024,
         1536,
         32,
@@ -1178,10 +1180,10 @@
         32
       ],
       "widgets_values_named": {
-        "比例": "原始比例",
+        "比例": "9:16",
         "模式": "总像素",
         "固定边像素": 1536,
-        "百万像素": 2,
+        "百万像素": 1,
         "长边最小": 1024,
         "长边最大": 1536,
         "自定宽度": 32,
@@ -1217,6 +1219,7 @@
         "guhai_ig_active": "图 1",
         "guhai_ig_active_set": [
           "➡️ 图 1",
+          "➡️ 图 2",
           "→ 输出比例与分辨率",
           "Qwen image 2.1",
           "保存图像",
@@ -1245,66 +1248,6 @@
       },
       "color": "#4d6574",
       "bgcolor": "#395160"
-    },
-    {
-      "id": 79,
-      "type": "QwenImage21SageAttentionT8",
-      "pos": [
-        2720,
-        2230
-      ],
-      "size": [
-        280,
-        60
-      ],
-      "flags": {},
-      "order": 30,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "model",
-          "name": "model",
-          "type": "MODEL",
-          "link": 374
-        },
-        {
-          "label": "backend_mode",
-          "name": "backend_mode",
-          "shape": 7,
-          "type": "COMBO",
-          "widget": {
-            "name": "backend_mode"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "label": "MODEL",
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            307
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "QwenImage21SageAttentionT8",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        },
-        "widget_ue_connectable": {
-          "backend_mode": true
-        }
-      },
-      "widgets_values": [
-        "sage_kitchen"
-      ],
-      "widgets_values_named": {
-        "backend_mode": "sage_kitchen"
-      }
     },
     {
       "id": 107,
@@ -1357,8 +1300,8 @@
       "id": 124,
       "type": "RestoreQwenImage21GH",
       "pos": [
-        3303.769745103371,
-        2087.7482967769884
+        3400.3673333262277,
+        2271.7507208021702
       ],
       "size": [
         270,
@@ -1408,8 +1351,8 @@
       "id": 12,
       "type": "KSampler",
       "pos": [
-        3610,
-        2100
+        3854.2291884851247,
+        2077.9228184568046
       ],
       "size": [
         266.2301962946881,
@@ -1423,7 +1366,7 @@
           "label": "模型",
           "name": "model",
           "type": "MODEL",
-          "link": 306
+          "link": 379
         },
         {
           "label": "正面条件",
@@ -1442,6 +1385,14 @@
           "name": "latent_image",
           "type": "LATENT",
           "link": 223
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 382
         }
       ],
       "outputs": [
@@ -1466,7 +1417,7 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        317119497718509,
+        855212597038328,
         "randomize",
         30,
         1,
@@ -1475,7 +1426,7 @@
         1
       ],
       "widgets_values_named": {
-        "seed": 317119497718509,
+        "seed": 855212597038328,
         "control_after_generate": "randomize",
         "steps": 30,
         "cfg": 1,
@@ -1488,15 +1439,15 @@
       "id": 174,
       "type": "GoohaiRouteBlocker",
       "pos": [
-        2070,
-        2110
+        2019.8246161124575,
+        2155.6140305933022
       ],
       "size": [
         250,
         90
       ],
       "flags": {},
-      "order": 20,
+      "order": 23,
       "mode": 0,
       "inputs": [
         {
@@ -1659,12 +1610,12 @@
           {
             "name": "A",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_vbdrp_00052_.png&type=temp&subfolder=&rand=0.056478758693905506"
+            "url": "/api/view?filename=rgthree.compare._temp_gvhak_00013_.png&type=temp&subfolder=&rand=0.0036574891746468108"
           },
           {
             "name": "B",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_vbdrp_00053_.png&type=temp&subfolder=&rand=0.7284890230031117"
+            "url": "/api/view?filename=rgthree.compare._temp_gvhak_00014_.png&type=temp&subfolder=&rand=0.33287585530149266"
           }
         ]
       ],
@@ -1674,13 +1625,13 @@
             {
               "name": "A",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_vbdrp_00052_.png&type=temp&subfolder=&rand=0.056478758693905506",
+              "url": "/api/view?filename=rgthree.compare._temp_gvhak_00013_.png&type=temp&subfolder=&rand=0.0036574891746468108",
               "img": {}
             },
             {
               "name": "B",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_vbdrp_00053_.png&type=temp&subfolder=&rand=0.7284890230031117",
+              "url": "/api/view?filename=rgthree.compare._temp_gvhak_00014_.png&type=temp&subfolder=&rand=0.33287585530149266",
               "img": {}
             }
           ]
@@ -1690,364 +1641,11 @@
       "bgcolor": "#353"
     },
     {
-      "id": 165,
-      "type": "QwenImage21BlockCacheT8",
-      "pos": [
-        2720,
-        2340
-      ],
-      "size": [
-        280,
-        280
-      ],
-      "flags": {},
-      "order": 31,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "model",
-          "name": "model",
-          "type": "MODEL",
-          "link": 307
-        },
-        {
-          "label": "residual_diff_threshold",
-          "name": "residual_diff_threshold",
-          "type": "FLOAT",
-          "widget": {
-            "name": "residual_diff_threshold"
-          },
-          "link": null
-        },
-        {
-          "label": "start_percent",
-          "name": "start_percent",
-          "type": "FLOAT",
-          "widget": {
-            "name": "start_percent"
-          },
-          "link": null
-        },
-        {
-          "label": "end_percent",
-          "name": "end_percent",
-          "type": "FLOAT",
-          "widget": {
-            "name": "end_percent"
-          },
-          "link": null
-        },
-        {
-          "label": "max_consecutive_hits",
-          "name": "max_consecutive_hits",
-          "type": "INT",
-          "widget": {
-            "name": "max_consecutive_hits"
-          },
-          "link": null
-        },
-        {
-          "label": "cache_device",
-          "name": "cache_device",
-          "type": "COMBO",
-          "widget": {
-            "name": "cache_device"
-          },
-          "link": null
-        },
-        {
-          "label": "metric_stride",
-          "name": "metric_stride",
-          "type": "INT",
-          "widget": {
-            "name": "metric_stride"
-          },
-          "link": null
-        },
-        {
-          "label": "max_cache_mb",
-          "name": "max_cache_mb",
-          "type": "INT",
-          "widget": {
-            "name": "max_cache_mb"
-          },
-          "link": null
-        },
-        {
-          "label": "threshold_mode",
-          "name": "threshold_mode",
-          "shape": 7,
-          "type": "COMBO",
-          "widget": {
-            "name": "threshold_mode"
-          },
-          "link": null
-        },
-        {
-          "label": "split_ratio",
-          "name": "split_ratio",
-          "shape": 7,
-          "type": "FLOAT",
-          "widget": {
-            "name": "split_ratio"
-          },
-          "link": null
-        },
-        {
-          "label": "late_threshold",
-          "name": "late_threshold",
-          "shape": 7,
-          "type": "FLOAT",
-          "widget": {
-            "name": "late_threshold"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "label": "MODEL",
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            308
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "QwenImage21BlockCacheT8",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        },
-        "widget_ue_connectable": {}
-      },
-      "widgets_values": [
-        0.08,
-        0.1,
-        0.85,
-        2,
-        "cpu",
-        8,
-        1024,
-        "constant",
-        0.5,
-        0.03
-      ],
-      "widgets_values_named": {
-        "residual_diff_threshold": 0.08,
-        "start_percent": 0.1,
-        "end_percent": 0.85,
-        "max_consecutive_hits": 2,
-        "cache_device": "cpu",
-        "metric_stride": 8,
-        "max_cache_mb": 1024,
-        "threshold_mode": "constant",
-        "split_ratio": 0.5,
-        "late_threshold": 0.03
-      }
-    },
-    {
-      "id": 75,
-      "type": "QwenImage21SpectrumT8",
-      "pos": [
-        3301.8848725516855,
-        2283.402946069101
-      ],
-      "size": [
-        270,
-        330
-      ],
-      "flags": {},
-      "order": 32,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "model",
-          "name": "model",
-          "type": "MODEL",
-          "link": 308
-        },
-        {
-          "label": "history",
-          "name": "history",
-          "type": "INT",
-          "widget": {
-            "name": "history"
-          },
-          "link": null
-        },
-        {
-          "label": "degree",
-          "name": "degree",
-          "type": "INT",
-          "widget": {
-            "name": "degree"
-          },
-          "link": null
-        },
-        {
-          "label": "ridge",
-          "name": "ridge",
-          "type": "FLOAT",
-          "widget": {
-            "name": "ridge"
-          },
-          "link": null
-        },
-        {
-          "label": "guard_threshold",
-          "name": "guard_threshold",
-          "type": "FLOAT",
-          "widget": {
-            "name": "guard_threshold"
-          },
-          "link": null
-        },
-        {
-          "label": "start_percent",
-          "name": "start_percent",
-          "type": "FLOAT",
-          "widget": {
-            "name": "start_percent"
-          },
-          "link": null
-        },
-        {
-          "label": "end_percent",
-          "name": "end_percent",
-          "type": "FLOAT",
-          "widget": {
-            "name": "end_percent"
-          },
-          "link": null
-        },
-        {
-          "label": "max_consecutive_hits",
-          "name": "max_consecutive_hits",
-          "type": "INT",
-          "widget": {
-            "name": "max_consecutive_hits"
-          },
-          "link": null
-        },
-        {
-          "label": "cache_device",
-          "name": "cache_device",
-          "type": "COMBO",
-          "widget": {
-            "name": "cache_device"
-          },
-          "link": null
-        },
-        {
-          "label": "max_cache_mb",
-          "name": "max_cache_mb",
-          "type": "INT",
-          "widget": {
-            "name": "max_cache_mb"
-          },
-          "link": null
-        },
-        {
-          "label": "threshold_mode",
-          "name": "threshold_mode",
-          "shape": 7,
-          "type": "COMBO",
-          "widget": {
-            "name": "threshold_mode"
-          },
-          "link": null
-        },
-        {
-          "label": "split_ratio",
-          "name": "split_ratio",
-          "shape": 7,
-          "type": "FLOAT",
-          "widget": {
-            "name": "split_ratio"
-          },
-          "link": null
-        },
-        {
-          "label": "late_threshold",
-          "name": "late_threshold",
-          "shape": 7,
-          "type": "FLOAT",
-          "widget": {
-            "name": "late_threshold"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "label": "MODEL",
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            306
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "QwenImage21SpectrumT8",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        },
-        "widget_ue_connectable": {
-          "late_threshold": true,
-          "max_consecutive_hits": true,
-          "cache_device": true,
-          "threshold_mode": true,
-          "degree": true,
-          "start_percent": true,
-          "history": true,
-          "max_cache_mb": true,
-          "ridge": true,
-          "end_percent": true,
-          "split_ratio": true,
-          "guard_threshold": true
-        }
-      },
-      "widgets_values": [
-        4,
-        2,
-        0.01,
-        0.25,
-        0.15,
-        0.85,
-        1,
-        "cpu",
-        1024,
-        "constant",
-        0.5,
-        0.08
-      ],
-      "widgets_values_named": {
-        "history": 4,
-        "degree": 2,
-        "ridge": 0.01,
-        "guard_threshold": 0.25,
-        "start_percent": 0.15,
-        "end_percent": 0.85,
-        "max_consecutive_hits": 1,
-        "cache_device": "cpu",
-        "max_cache_mb": 1024,
-        "threshold_mode": "constant",
-        "split_ratio": 0.5,
-        "late_threshold": 0.08
-      }
-    },
-    {
       "id": 2,
       "type": "LoadImage",
       "pos": [
-        560,
-        2740
+        560.7788991015696,
+        2738.442254089516
       ],
       "size": [
         310,
@@ -2057,7 +1655,7 @@
         "disabled": false
       },
       "order": 9,
-      "mode": 4,
+      "mode": 0,
       "inputs": [],
       "outputs": [
         {
@@ -2090,14 +1688,14 @@
         },
         "widget_ue_connectable": {},
         "#sdppp_simple_mask": "canvas",
-        "guhaiImageValue": "498465.jpg"
+        "guhaiImageValue": "素线稿参考.jpg"
       },
       "widgets_values": [
-        "498465.jpg",
+        "素线稿参考.jpg",
         "image"
       ],
       "widgets_values_named": {
-        "image": "498465.jpg",
+        "image": "素线稿参考.jpg",
         "upload": "image"
       }
     },
@@ -2113,7 +1711,7 @@
         460
       ],
       "flags": {},
-      "order": 22,
+      "order": 25,
       "mode": 0,
       "inputs": [
         {
@@ -2260,7 +1858,7 @@
           "name": "prompt",
           "type": "STRING",
           "links": [
-            366
+            380
           ]
         },
         {
@@ -2299,9 +1897,9 @@
         "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
         "自动",
         false,
-        1798834624,
+        3002408502,
         "随机",
-        "自动"
+        "运行后自动卸载"
       ],
       "widgets_values_named": {
         "用户提示词": "",
@@ -2310,9 +1908,9 @@
         "视觉模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
         "输出语言": "自动",
         "透明背景": false,
-        "种子值": 1798834624,
+        "种子值": 3002408502,
         "种子模式": "随机",
-        "卸载模型": "自动"
+        "卸载模型": "运行后自动卸载"
       },
       "color": "#514d6a",
       "bgcolor": "#3d3956"
@@ -2367,16 +1965,23 @@
           "input_ue_unconnectable": {},
           "version": "7.8"
         },
-        "guhaiImageValue": "03cd2ee56656496ab5987c54baf22aad.jpeg",
-        "guhaiPreserveAlpha": false
+        "guhaiImageValue": "高清动漫人物-20261201201006_00001_.png [input]",
+        "guhaiPreserveAlpha": false,
+        "guhaiMaskOutputState": {
+          "mode": "original",
+          "color": "red",
+          "opacity": 50,
+          "fill": true,
+          "inverted": false
+        }
       },
       "widgets_values": [
-        "03cd2ee56656496ab5987c54baf22aad.jpeg",
+        "高清动漫人物-20261201201006_00001_.png [input]",
         false,
         ""
       ],
       "widgets_values_named": {
-        "image": "03cd2ee56656496ab5987c54baf22aad.jpeg",
+        "image": "高清动漫人物-20261201201006_00001_.png [input]",
         "保留透明通道": false,
         "crop": ""
       }
@@ -2487,15 +2092,15 @@
       "id": 194,
       "type": "LoraLoaderModelOnly",
       "pos": [
-        2370,
-        2530
+        2440.4148594209983,
+        2566.3399388198195
       ],
       "size": [
         330,
         85
       ],
       "flags": {},
-      "order": 21,
+      "order": 24,
       "mode": 0,
       "inputs": [
         {
@@ -2533,77 +2138,18 @@
       }
     },
     {
-      "id": 195,
-      "type": "GoohaiDisplayAny",
-      "pos": [
-        2807.8273404645847,
-        2782.122003614476
-      ],
-      "size": [
-        550,
-        460
-      ],
-      "flags": {},
-      "order": 25,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "字符串",
-          "name": "Any",
-          "shape": 7,
-          "type": "STRING",
-          "link": 366
-        }
-      ],
-      "outputs": [
-        {
-          "label": "字符串",
-          "name": "Any",
-          "type": "STRING",
-          "links": [
-            367
-          ]
-        }
-      ],
-      "properties": {
-        "aux_id": "goohai/Goohaitools-comfyui",
-        "ver": "83abca47fa10d47a1ffd0c7cb62b7fa2a9dc0ddc",
-        "Node name for S&R": "GoohaiDisplayAny",
-        "gh_font_size": 16,
-        "gh_font_color": "#8693a2",
-        "gh_text_style_customized": true,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {}
-        },
-        "gh_display_preview": {
-          "type": "STRING",
-          "text": "将输入图片中人物身后的背景由灰色颗粒质感石墙替换为厨房场景，呈现整洁明亮的现代厨房环境，包含浅色橱柜、操作台面与灶具等生活化陈设，背景处于人物身后并带有自然的景深虚化，使人物主体突出；新背景的光照方向与色温与人物身上既有的柔和自然光保持一致，人物边缘与新背景过渡自然无缝。在此基础上，完整保留人物的面部特征与五官比例、自然肤色、灰蓝色长卷发的发型与发质、平静直视镜头的表情，保留她佩戴的黑色蕾丝流苏颈链以及白色露肩上衣的款式与版型，人物的姿态、位置与半身取景构图均与输入图完全一致，画面左下角的\"齐阿阿伟\"与\"bobo.so\"文字水印保持原样不变。",
-          "images": [],
-          "audio": [],
-          "video": []
-        }
-      },
-      "widgets_values": [
-        "STRING"
-      ],
-      "widgets_values_named": {
-        "gh_input_type": "STRING"
-      }
-    },
-    {
       "id": 196,
       "type": "easy ifElse",
       "pos": [
-        3910,
-        2210
+        3444.3998533562917,
+        2420.426741290621
       ],
       "size": [
         210,
         80
       ],
       "flags": {},
-      "order": 29,
+      "order": 32,
       "mode": 0,
       "inputs": [
         {
@@ -2633,7 +2179,7 @@
           "name": "*",
           "type": "*",
           "links": [
-            374
+            379
           ]
         }
       ],
@@ -2657,15 +2203,15 @@
       "id": 197,
       "type": "GoohaiAnyExists",
       "pos": [
-        3910,
-        2095
+        3221.875510639905,
+        2085.8140442615677
       ],
       "size": [
         210,
         55
       ],
       "flags": {},
-      "order": 28,
+      "order": 31,
       "mode": 0,
       "inputs": [
         {
@@ -2744,13 +2290,152 @@
         "Node name for S&R": "CR Prompt Text"
       },
       "widgets_values": [
-        "prompt"
+        "以<image1>中人物的姿势、身体比例、肢体朝向和角度为唯一依据，生成一张类似于素体线稿图。将<image1>中人物的姿态完整提取：长发披散、头部微侧、右臂向身体外侧下方伸展、左臂向下和身体侧后方轻微伸展、双腿交叉站立、身体重心略向一侧倾斜，并以<image1>中人物的身体比例（头身比、肩宽、腰臀曲线、腿长）和肢体朝向角度重新绘制。输出为纯黑白素体线稿风格，参考<image2>仅用干净、均匀、流畅的黑色线条勾勒头部、躯干、四肢的轮廓与结构线、颈部、锁骨、肩线、手臂与手部结构线、腰腹中线、骨盆与大腿、膝盖、小腿及脚部结构线，并保留贯穿身体的辅助透视线（如头部的十字中线、躯干与腿部的延伸构造线），线条粗细均匀、无填充、无阴影、无色彩，背景为纯白色。不绘制<image1>中的任何服装、配饰、头发细节或纹理，保持<image1>人物的面部朝向、表情方向、手臂与腿部的相对位置、交叉站姿与<image1>完全一致，输出为单个人物素体线稿，画面中不出现其他人物或物体。"
       ],
       "widgets_values_named": {
-        "prompt": "prompt"
+        "prompt": "以<image1>中人物的姿势、身体比例、肢体朝向和角度为唯一依据，生成一张类似于素体线稿图。将<image1>中人物的姿态完整提取：长发披散、头部微侧、右臂向身体外侧下方伸展、左臂向下和身体侧后方轻微伸展、双腿交叉站立、身体重心略向一侧倾斜，并以<image1>中人物的身体比例（头身比、肩宽、腰臀曲线、腿长）和肢体朝向角度重新绘制。输出为纯黑白素体线稿风格，参考<image2>仅用干净、均匀、流畅的黑色线条勾勒头部、躯干、四肢的轮廓与结构线、颈部、锁骨、肩线、手臂与手部结构线、腰腹中线、骨盆与大腿、膝盖、小腿及脚部结构线，并保留贯穿身体的辅助透视线（如头部的十字中线、躯干与腿部的延伸构造线），线条粗细均匀、无填充、无阴影、无色彩，背景为纯白色。不绘制<image1>中的任何服装、配饰、头发细节或纹理，保持<image1>人物的面部朝向、表情方向、手臂与腿部的相对位置、交叉站姿与<image1>完全一致，输出为单个人物素体线稿，画面中不出现其他人物或物体。"
       },
       "color": "#223",
       "bgcolor": "#335"
+    },
+    {
+      "id": 200,
+      "type": "Note",
+      "pos": [
+        -754.8823543303761,
+        2205.202776185334
+      ],
+      "size": [
+        607.2116580806115,
+        436.5610668463634
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "工作流使用说明",
+      "properties": {},
+      "widgets_values": [
+        "1.关闭所有参考图开关后为文生图工作模式，若提示词为空则模型自由生成\n2.打开图一开关则为图生图/图像编辑工作流，上传图片后，若不填写提示词则会基于图片进行提示词反推也就是图生图，生成相似风格的图片。若填写了提示词，则会基于图片和用户填写的提示词，反推图像编辑提示词，执行图像编辑。\n3、图片加载节点支持用户绘制遮罩，这在执行图像编辑时会很有用，使用填充遮罩可以将要修改的部分使用遮罩覆盖，需要将是否禁用遮罩节点中的是否阻断设置为通过，使用画圈遮罩则将要修改的部分通过遮罩圈起来，不填充，此时需要将是否禁用遮罩节点中的是否阻断设置为阻断\n4、要生成透明背景的图片需要将Qwen image 2.1 提示词优化节点中的透明背景选项打开，否则关闭\n5、如果上传的是背景透明的图片，则最好将加载图像节点的RGBA通道打开，否则会默认给图片加一个黑色的背景"
+      ],
+      "widgets_values_named": {
+        "text": "1.关闭所有参考图开关后为文生图工作模式，若提示词为空则模型自由生成\n2.打开图一开关则为图生图/图像编辑工作流，上传图片后，若不填写提示词则会基于图片进行提示词反推也就是图生图，生成相似风格的图片。若填写了提示词，则会基于图片和用户填写的提示词，反推图像编辑提示词，执行图像编辑。\n3、图片加载节点支持用户绘制遮罩，这在执行图像编辑时会很有用，使用填充遮罩可以将要修改的部分使用遮罩覆盖，需要将是否禁用遮罩节点中的是否阻断设置为通过，使用画圈遮罩则将要修改的部分通过遮罩圈起来，不填充，此时需要将是否禁用遮罩节点中的是否阻断设置为阻断\n4、要生成透明背景的图片需要将Qwen image 2.1 提示词优化节点中的透明背景选项打开，否则关闭\n5、如果上传的是背景透明的图片，则最好将加载图像节点的RGBA通道打开，否则会默认给图片加一个黑色的背景"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 201,
+      "type": "Note",
+      "pos": [
+        -1133.2691925380764,
+        2205.9073830435227
+      ],
+      "size": [
+        360.2131005315337,
+        432.39597755465246
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "参考使用场景与提示词",
+      "properties": {},
+      "widgets_values": [
+        "角色姿势生成\n1、打开图二的开关并上传一张你想要生成的姿势素体线稿图\n2、提示词：以<image1>中人物的姿势、身体比例、肢体朝向和角度为唯一依据，生成一张类似于素体线稿图。将<image1>中人物的姿态完整提取：长发披散、头部微侧、右臂向身体外侧下方伸展、左臂向下和身体侧后方轻微伸展、双腿交叉站立、身体重心略向一侧倾斜，并以<image1>中人物的身体比例（头身比、肩宽、腰臀曲线、腿长）和肢体朝向角度重新绘制。输出为纯黑白素体线稿风格，参考<image2>仅用干净、均匀、流畅的黑色线条勾勒头部、躯干、四肢的轮廓与结构线、颈部、锁骨、肩线、手臂与手部结构线、腰腹中线、骨盆与大腿、膝盖、小腿及脚部结构线，并保留贯穿身体的辅助透视线（如头部的十字中线、躯干与腿部的延伸构造线），线条粗细均匀、无填充、无阴影、无色彩，背景为纯白色。不绘制<image1>中的任何服装、配饰、头发细节或纹理，保持<image1>人物的面部朝向、表情方向、手臂与腿部的相对位置、交叉站姿与<image1>完全一致，输出为单个人物素体线稿，画面中不出现其他人物或物体。"
+      ],
+      "widgets_values_named": {
+        "text": "角色姿势生成\n1、打开图二的开关并上传一张你想要生成的姿势素体线稿图\n2、提示词：以<image1>中人物的姿势、身体比例、肢体朝向和角度为唯一依据，生成一张类似于素体线稿图。将<image1>中人物的姿态完整提取：长发披散、头部微侧、右臂向身体外侧下方伸展、左臂向下和身体侧后方轻微伸展、双腿交叉站立、身体重心略向一侧倾斜，并以<image1>中人物的身体比例（头身比、肩宽、腰臀曲线、腿长）和肢体朝向角度重新绘制。输出为纯黑白素体线稿风格，参考<image2>仅用干净、均匀、流畅的黑色线条勾勒头部、躯干、四肢的轮廓与结构线、颈部、锁骨、肩线、手臂与手部结构线、腰腹中线、骨盆与大腿、膝盖、小腿及脚部结构线，并保留贯穿身体的辅助透视线（如头部的十字中线、躯干与腿部的延伸构造线），线条粗细均匀、无填充、无阴影、无色彩，背景为纯白色。不绘制<image1>中的任何服装、配饰、头发细节或纹理，保持<image1>人物的面部朝向、表情方向、手臂与腿部的相对位置、交叉站姿与<image1>完全一致，输出为单个人物素体线稿，画面中不出现其他人物或物体。"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 202,
+      "type": "PreviewAny",
+      "pos": [
+        2803.490698790509,
+        2783.8201939701435
+      ],
+      "size": [
+        551.8592105896842,
+        454.2909904367283
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 380
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            381
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "PreviewAny"
+      },
+      "widgets_values": [],
+      "widgets_values_named": {}
+    },
+    {
+      "id": 203,
+      "type": "Seed (rgthree)",
+      "pos": [
+        3497.4387017023823,
+        2087.5850857922337
+      ],
+      "size": [
+        293.229655768235,
+        169.88633813723612
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "SEED",
+          "shape": 3,
+          "type": "INT",
+          "links": [
+            382
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "bc48c6aaeca87bedbc14245d89f9bc6be37a630e",
+        "randomMax": 1125899906842624,
+        "randomMin": 0
+      },
+      "widgets_values": [
+        -1,
+        "",
+        "",
+        "okay"
+      ],
+      "widgets_values_named": {
+        "seed": -1,
+        "🎲 Randomize Each Time": "",
+        "🎲 New Fixed Random": "",
+        "USE_LAST_SEED": "okay"
+      }
     }
   ],
   "links": [
@@ -2873,30 +2558,6 @@
       124,
       0,
       "IMAGE"
-    ],
-    [
-      306,
-      75,
-      0,
-      12,
-      0,
-      "MODEL"
-    ],
-    [
-      307,
-      79,
-      0,
-      165,
-      0,
-      "MODEL"
-    ],
-    [
-      308,
-      165,
-      0,
-      75,
-      0,
-      "MODEL"
     ],
     [
       332,
@@ -3091,22 +2752,6 @@
       "IMAGE"
     ],
     [
-      366,
-      179,
-      0,
-      195,
-      0,
-      "STRING"
-    ],
-    [
-      367,
-      195,
-      0,
-      118,
-      10,
-      "STRING"
-    ],
-    [
       368,
       170,
       0,
@@ -3147,20 +2792,44 @@
       "MODEL"
     ],
     [
-      374,
-      196,
-      0,
-      79,
-      0,
-      "MODEL"
-    ],
-    [
       376,
       199,
       0,
       179,
       8,
       "STRING"
+    ],
+    [
+      379,
+      196,
+      0,
+      12,
+      0,
+      "MODEL"
+    ],
+    [
+      380,
+      179,
+      0,
+      202,
+      0,
+      "STRING"
+    ],
+    [
+      381,
+      202,
+      0,
+      118,
+      10,
+      "STRING"
+    ],
+    [
+      382,
+      203,
+      0,
+      12,
+      4,
+      "INT"
     ]
   ],
   "groups": [
@@ -3320,10 +2989,10 @@
     ],
     "VHS_latentpreview": true,
     "ds": {
-      "scale": 0.7972024500000869,
+      "scale": 0.5989500000000771,
       "offset": [
-        -1512.7619399200225,
-        -1644.1635221012118
+        995.333803691088,
+        -1642.784936451541
       ]
     },
     "gradientNodeSettings": {},
@@ -3333,10 +3002,16 @@
     "KKvideo_latentpreviewrate": 0,
     "pixaromaGroups": [],
     "VHS_latentpreviewrate": 0,
-    "frontendVersion": "1.57.1"
+    "frontendVersion": "1.59.15"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "12": 0
+    }
   },
   "version": 0.4,
   "seed_widgets": {
-    "12": 0
+    "12": 0,
+    "203": 0
   }
 }

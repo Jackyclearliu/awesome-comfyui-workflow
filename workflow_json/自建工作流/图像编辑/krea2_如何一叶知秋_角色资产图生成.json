@@ -1,0 +1,1273 @@
+{
+  "id": "1394068e-c4e6-4341-acb5-1f024aa52301",
+  "revision": 0,
+  "last_node_id": 150,
+  "last_link_id": 220,
+  "nodes": [
+    {
+      "id": 35,
+      "type": "Krea2EditModelPatch",
+      "pos": [
+        986.9423249904329,
+        -499.9264770638986
+      ],
+      "size": [
+        236.1954545454546,
+        294
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 47
+        },
+        {
+          "name": "source_latent",
+          "type": "LATENT",
+          "link": 48
+        },
+        {
+          "name": "source_latent_b",
+          "shape": 7,
+          "type": "LATENT",
+          "link": null
+        },
+        {
+          "name": "ref_boost_mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 50
+        },
+        {
+          "name": "source_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 76
+        },
+        {
+          "name": "source_image_b",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "target_latent",
+          "shape": 7,
+          "type": "LATENT",
+          "link": 53
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            37
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-krea2edit",
+        "ver": "86f886dac23013d88996e3a2e99093ba44d322fb",
+        "Node name for S&R": "Krea2EditModelPatch",
+        "aux_id": "lbouaraba/comfyui-krea2edit"
+      },
+      "widgets_values": [
+        4,
+        1,
+        "fit",
+        "aligned (trained)",
+        "aligned (trained)"
+      ],
+      "widgets_values_named": {
+        "ref_boost": 4,
+        "ref_boost_a": 1,
+        "fit_mode": "fit",
+        "ref_position": "aligned (trained)",
+        "ref_position_a": "aligned (trained)"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 43,
+      "type": "UNETLoader",
+      "pos": [
+        57.80893321359327,
+        -711.1990540971982
+      ],
+      "size": [
+        400.8176644778255,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            58
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "UNETLoader",
+        "models": [
+          {
+            "name": "krea2_turbo_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+            "directory": "diffusion_models"
+          }
+        ]
+      },
+      "widgets_values": [
+        "krea2\\krea2_turbo_fp8_scaled.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "krea2\\krea2_turbo_fp8_scaled.safetensors",
+        "weight_dtype": "default"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 28,
+      "type": "EmptySD3LatentImage",
+      "pos": [
+        448.0368335053162,
+        -236.5897603158014
+      ],
+      "size": [
+        270,
+        150
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 219
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 220
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            40,
+            53
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "EmptySD3LatentImage"
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ],
+      "widgets_values_named": {
+        "width": 1024,
+        "height": 1024,
+        "batch_size": 1
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 42,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        57.57706237759397,
+        -577.4344446055132
+      ],
+      "size": [
+        402.2337884498479,
+        82
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 58
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            47
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2\\QuadView_krea2_v1.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "krea2\\QuadView_krea2_v1.safetensors",
+        "strength_model": 1
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 40,
+      "type": "CLIPLoader",
+      "pos": [
+        57.18208605369843,
+        -436.53436330726794
+      ],
+      "size": [
+        401.9863936381539,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            44,
+            54
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "CLIPLoader",
+        "models": [
+          {
+            "name": "qwen3vl_4b_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+            "directory": "text_encoders"
+          }
+        ]
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 41,
+      "type": "VAELoader",
+      "pos": [
+        51.73521210524167,
+        -269.6238099364059
+      ],
+      "size": [
+        400.91083089998074,
+        58
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            36,
+            50,
+            60
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "VAELoader",
+        "models": [
+          {
+            "name": "qwen_image_vae.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors",
+            "directory": "vae"
+          }
+        ]
+      },
+      "widgets_values": [
+        "qwen_image_vae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      },
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 51,
+      "type": "ImageScaleToTotalPixels",
+      "pos": [
+        589.9996178536925,
+        121.57337853585823
+      ],
+      "size": [
+        248.07209924803783,
+        106
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 83
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            75,
+            76,
+            77,
+            78
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "Node name for S&R": "ImageScaleToTotalPixels"
+      },
+      "widgets_values": [
+        "lanczos",
+        1,
+        8
+      ],
+      "widgets_values_named": {
+        "upscale_method": "lanczos",
+        "megapixels": 1,
+        "resolution_steps": 8
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 44,
+      "type": "VAEEncode",
+      "pos": [
+        693.1180382033555,
+        -51.507325399744744
+      ],
+      "size": [
+        140,
+        46
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 78
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 60
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            48
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "VAEEncode"
+      },
+      "color": "#332922",
+      "bgcolor": "#593930"
+    },
+    {
+      "id": 29,
+      "type": "VAEDecode",
+      "pos": [
+        648.2386121251056,
+        378.6210693039209
+      ],
+      "size": [
+        235.65500990369446,
+        46
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 35
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 36
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "VAEDecode"
+      },
+      "color": "#332922",
+      "bgcolor": "#593930"
+    },
+    {
+      "id": 39,
+      "type": "Seed (rgthree)",
+      "pos": [
+        979.5725356727099,
+        -713.9611223985621
+      ],
+      "size": [
+        243.54457697527994,
+        130
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "随机种",
+          "shape": 3,
+          "type": "INT",
+          "links": [
+            41
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "6b76ee6f2c5a007710b5a16f97c94330d6ecc871",
+        "randomMax": 1125899906842624,
+        "randomMin": 0,
+        "aux_id": "rgthree/rgthree-comfy"
+      },
+      "widgets_values": [
+        -1,
+        "",
+        "",
+        "okay"
+      ],
+      "widgets_values_named": {
+        "seed": -1,
+        "🎲 Randomize Each Time": "",
+        "🎲 New Fixed Random": "",
+        "USE_LAST_SEED": "okay"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 46,
+      "type": "Label (rgthree)",
+      "pos": [
+        18.22551359455622,
+        -1012.933452899227
+      ],
+      "size": [
+        1253.515625,
+        160
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "▶krea2-单图编辑",
+      "properties": {
+        "fontSize": 160,
+        "fontFamily": "Arial",
+        "fontColor": "#3CB371",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "angle": 0,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 139,
+      "type": "Label (rgthree)",
+      "pos": [
+        -448.1626878032098,
+        -853.7491578546484
+      ],
+      "size": [
+        227.6103515625,
+        38
+      ],
+      "flags": {
+        "allow_interaction": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "▼提示词案例",
+      "properties": {
+        "fontSize": 38,
+        "fontFamily": "Arial",
+        "fontColor": "#FF6347",
+        "textAlign": "left",
+        "backgroundColor": "transparent",
+        "padding": 0,
+        "borderRadius": 0,
+        "angle": 0,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 30,
+      "type": "KSampler",
+      "pos": [
+        1259.040013688251,
+        -732.024745190738
+      ],
+      "size": [
+        210,
+        562.8269230769231
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 37
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 38
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 39
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 40
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 41
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            35
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        1088049369132323,
+        "randomize",
+        10,
+        1,
+        "euler",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 1088049369132323,
+        "control_after_generate": "randomize",
+        "steps": 10,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 27,
+      "type": "SaveImage",
+      "pos": [
+        985.3508110846802,
+        -109.15113532289753
+      ],
+      "size": [
+        487.88220272578496,
+        675.6102581588761
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "krea2_identity_edit"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "krea2_identity_edit"
+      }
+    },
+    {
+      "id": 36,
+      "type": "Krea2EditGroundedEncode",
+      "pos": [
+        747.1620105122707,
+        -288.78927136709996
+      ],
+      "size": [
+        239.1470703125,
+        206
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 14,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 54
+        },
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 77
+        },
+        {
+          "name": "image_b",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "widget": {
+            "name": "prompt"
+          },
+          "link": 57
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            38
+          ]
+        }
+      ],
+      "title": "Krea2 Edit (grounded)",
+      "properties": {
+        "cnr_id": "comfyui-krea2edit",
+        "ver": "86f886dac23013d88996e3a2e99093ba44d322fb",
+        "Node name for S&R": "Krea2EditGroundedEncode",
+        "aux_id": "lbouaraba/comfyui-krea2edit"
+      },
+      "widgets_values": [
+        "Change her outfit to a red raincoat.",
+        1024,
+        ""
+      ],
+      "widgets_values_named": {
+        "prompt": "Change her outfit to a red raincoat.",
+        "grounding_px": 1024,
+        "system_prompt": ""
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 34,
+      "type": "Krea2EditGroundedEncode",
+      "pos": [
+        751.8574893264038,
+        -231.97012460110477
+      ],
+      "size": [
+        225,
+        190
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 44
+        },
+        {
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 75
+        },
+        {
+          "name": "image_b",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            39
+          ]
+        }
+      ],
+      "title": "negative (leave empty)",
+      "properties": {
+        "cnr_id": "comfyui-krea2edit",
+        "ver": "86f886dac23013d88996e3a2e99093ba44d322fb",
+        "Node name for S&R": "Krea2EditGroundedEncode",
+        "aux_id": "lbouaraba/comfyui-krea2edit"
+      },
+      "widgets_values": [
+        "",
+        768,
+        ""
+      ],
+      "widgets_values_named": {
+        "prompt": "",
+        "grounding_px": 768,
+        "system_prompt": ""
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 45,
+      "type": "LoadImage",
+      "pos": [
+        44.61363830113061,
+        -114.09851606905167
+      ],
+      "size": [
+        490.58896607094107,
+        681.7820375909026
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            83
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.26.0",
+        "Node name for S&R": "LoadImage",
+        "guhaiImageValue": "测试图-(31).jpg"
+      },
+      "widgets_values": [
+        "测试图-(31).jpg",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "测试图-(31).jpg",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 138,
+      "type": "Note",
+      "pos": [
+        -458.60297676896334,
+        -773.5762901166795
+      ],
+      "size": [
+        455.9504639936686,
+        589.7999954940069
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "提示词案例",
+      "properties": {},
+      "widgets_values": [
+        "1、convert the character in the image to a Character Sheet showing a face close-up,front full body,side full body and back full body\n\n\n\n\n\n\n\n\n\n"
+      ],
+      "widgets_values_named": {
+        "text": "1、convert the character in the image to a Character Sheet showing a face close-up,front full body,side full body and back full body\n\n\n\n\n\n\n\n\n\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 37,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        485.0536781790132,
+        -716.6768517790906
+      ],
+      "size": [
+        462.09078397977237,
+        349.96517216697055
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            57
+          ]
+        }
+      ],
+      "title": "提示词",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.7",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "convert the character in the image to a Character Sheet showing a face close-up,front full body,side full body and back full body"
+      ],
+      "widgets_values_named": {
+        "value": "convert the character in the image to a Character Sheet showing a face close-up,front full body,side full body and back full body"
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 150,
+      "type": "ResolutionSelector",
+      "pos": [
+        210.3922658777717,
+        -157.09101371938084
+      ],
+      "size": [
+        270,
+        150
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            219
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            220
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "ResolutionSelector"
+      },
+      "widgets_values": [
+        "1:1 (Square)",
+        1,
+        8
+      ],
+      "widgets_values_named": {
+        "aspect_ratio": "1:1 (Square)",
+        "megapixels": 1,
+        "multiple": 8
+      }
+    }
+  ],
+  "links": [
+    [
+      32,
+      29,
+      0,
+      27,
+      0,
+      "IMAGE"
+    ],
+    [
+      35,
+      30,
+      0,
+      29,
+      0,
+      "LATENT"
+    ],
+    [
+      36,
+      41,
+      0,
+      29,
+      1,
+      "VAE"
+    ],
+    [
+      37,
+      35,
+      0,
+      30,
+      0,
+      "MODEL"
+    ],
+    [
+      38,
+      36,
+      0,
+      30,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      39,
+      34,
+      0,
+      30,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      40,
+      28,
+      0,
+      30,
+      3,
+      "LATENT"
+    ],
+    [
+      41,
+      39,
+      0,
+      30,
+      4,
+      "INT"
+    ],
+    [
+      44,
+      40,
+      0,
+      34,
+      0,
+      "CLIP"
+    ],
+    [
+      47,
+      42,
+      0,
+      35,
+      0,
+      "MODEL"
+    ],
+    [
+      48,
+      44,
+      0,
+      35,
+      1,
+      "LATENT"
+    ],
+    [
+      50,
+      41,
+      0,
+      35,
+      4,
+      "VAE"
+    ],
+    [
+      53,
+      28,
+      0,
+      35,
+      7,
+      "LATENT"
+    ],
+    [
+      54,
+      40,
+      0,
+      36,
+      0,
+      "CLIP"
+    ],
+    [
+      57,
+      37,
+      0,
+      36,
+      3,
+      "STRING"
+    ],
+    [
+      58,
+      43,
+      0,
+      42,
+      0,
+      "MODEL"
+    ],
+    [
+      60,
+      41,
+      0,
+      44,
+      1,
+      "VAE"
+    ],
+    [
+      75,
+      51,
+      0,
+      34,
+      1,
+      "IMAGE"
+    ],
+    [
+      76,
+      51,
+      0,
+      35,
+      5,
+      "IMAGE"
+    ],
+    [
+      77,
+      51,
+      0,
+      36,
+      1,
+      "IMAGE"
+    ],
+    [
+      78,
+      51,
+      0,
+      44,
+      0,
+      "IMAGE"
+    ],
+    [
+      83,
+      45,
+      0,
+      51,
+      0,
+      "IMAGE"
+    ],
+    [
+      219,
+      150,
+      0,
+      28,
+      0,
+      "INT"
+    ],
+    [
+      220,
+      150,
+      1,
+      28,
+      1,
+      "INT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 6,
+      "title": "▶krea2-单图编辑",
+      "bounding": [
+        32.62607055017681,
+        -802.4070768244706,
+        1501.211149712894,
+        1421.7494916766527
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.8140274938686204,
+      "offset": [
+        746.0480438279859,
+        916.755827356131
+      ]
+    },
+    "frontendVersion": "1.59.15"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "30": 0,
+      "39": 0
+    }
+  },
+  "version": 0.4,
+  "seed_widgets": {
+    "30": 0,
+    "39": 0
+  }
+}

@@ -129,12 +129,12 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        "qwen3.5_9b_int8_convrot.safetensors",
+        "qwen3vl_8b_bf16.safetensors",
         "qwen_image",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_8b_bf16.safetensors",
         "type": "qwen_image",
         "device": "default"
       },
@@ -774,16 +774,16 @@
         "widget_ue_connectable": {},
         "guhaiPreserveAlpha": false,
         "guhaiOriginalFilename": "f420e31acfc57f7fe4bdf844545478a622c0860d20938a3e2cb90b17ad5aa919.png",
-        "guhaiImageValue": "clipspace/clipspace-painted-output-1793783240229__ghm-original-red-50-1-0-goohai.png [input]",
+        "guhaiImageValue": "clipspace/clipspace-painted-output-1796189837407__ghm-original-red-50-1-0-goohai.png [input]",
         "image": "clipspace-painted-masked-1793618279399.png [input]"
       },
       "widgets_values": [
-        "clipspace/clipspace-painted-output-1793783240229__ghm-original-red-50-1-0-goohai.png [input]",
+        "clipspace/clipspace-painted-output-1796189837407__ghm-original-red-50-1-0-goohai.png [input]",
         false,
         ""
       ],
       "widgets_values_named": {
-        "image": "clipspace/clipspace-painted-output-1793783240229__ghm-original-red-50-1-0-goohai.png [input]",
+        "image": "clipspace/clipspace-painted-output-1796189837407__ghm-original-red-50-1-0-goohai.png [input]",
         "保留透明通道": false,
         "crop": ""
       }
@@ -1119,12 +1119,12 @@
           {
             "name": "A",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_csgyb_00003_.png&type=temp&subfolder=&rand=0.2930775598841199"
+            "url": "/api/view?filename=rgthree.compare._temp_uyoaz_00005_.png&type=temp&subfolder=&rand=0.8228127948746744"
           },
           {
             "name": "B",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_csgyb_00004_.png&type=temp&subfolder=&rand=0.4755457008127649"
+            "url": "/api/view?filename=rgthree.compare._temp_uyoaz_00006_.png&type=temp&subfolder=&rand=0.2795704360687984"
           }
         ]
       ],
@@ -1134,13 +1134,13 @@
             {
               "name": "A",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_csgyb_00003_.png&type=temp&subfolder=&rand=0.2930775598841199",
+              "url": "/api/view?filename=rgthree.compare._temp_uyoaz_00005_.png&type=temp&subfolder=&rand=0.8228127948746744",
               "img": {}
             },
             {
               "name": "B",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_csgyb_00004_.png&type=temp&subfolder=&rand=0.4755457008127649",
+              "url": "/api/view?filename=rgthree.compare._temp_uyoaz_00006_.png&type=temp&subfolder=&rand=0.2795704360687984",
               "img": {}
             }
           ]
@@ -2222,13 +2222,19 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.41772481694161273,
+      "scale": 0.5559917313492879,
       "offset": [
-        -6932.934474514554,
-        -1618.936942963578
+        -7959.053009785379,
+        -2275.9145927740046
       ]
     },
-    "frontendVersion": "1.57.1"
+    "frontendVersion": "1.59.15"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "17": 0,
+      "22": 0
+    }
   },
   "version": 0.4,
   "seed_widgets": {

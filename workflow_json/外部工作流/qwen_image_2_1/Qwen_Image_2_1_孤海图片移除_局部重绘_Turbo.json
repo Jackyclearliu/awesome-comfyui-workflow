@@ -1,8 +1,8 @@
 {
   "id": "15e48c07-15b5-4475-86e3-b820b6890ad1",
   "revision": 0,
-  "last_node_id": 303,
-  "last_link_id": 592,
+  "last_node_id": 306,
+  "last_link_id": 598,
   "nodes": [
     {
       "id": 9,
@@ -44,12 +44,12 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        "qwen3.5_9b_int8_convrot.safetensors",
+        "qwen3vl_8b_bf16.safetensors",
         "qwen_image",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_8b_bf16.safetensors",
         "type": "qwen_image",
         "device": "default"
       },
@@ -206,59 +206,6 @@
       "color": "rgba(38, 73, 116, 0.7)"
     },
     {
-      "id": 208,
-      "type": "Get Image Size",
-      "pos": [
-        4370,
-        2635
-      ],
-      "size": [
-        260,
-        50
-      ],
-      "flags": {
-        "collapsed": false,
-        "disabled": false
-      },
-      "order": 24,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "图像",
-          "name": "image",
-          "type": "IMAGE",
-          "link": 383
-        }
-      ],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            384
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            385
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "masquerade-nodes-comfyui",
-        "ver": "432cb4d146a391b387a0cd25ace824328b5b61cf",
-        "Node name for S&R": "Get Image Size",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.5.2"
-        },
-        "widget_ue_connectable": {}
-      }
-    },
-    {
       "id": 209,
       "type": "图像缩放V2_孤海",
       "pos": [
@@ -272,7 +219,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 26,
+      "order": 27,
       "mode": 0,
       "inputs": [
         {
@@ -296,7 +243,7 @@
           "widget": {
             "name": "宽度"
           },
-          "link": 384
+          "link": 594
         },
         {
           "label": "高度",
@@ -305,7 +252,7 @@
           "widget": {
             "name": "高度"
           },
-          "link": 385
+          "link": 595
         },
         {
           "label": "缩放方法",
@@ -473,7 +420,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 37,
+      "order": 38,
       "mode": 0,
       "inputs": [
         {
@@ -554,59 +501,6 @@
       }
     },
     {
-      "id": 248,
-      "type": "Get Image Size",
-      "pos": [
-        5350,
-        2165
-      ],
-      "size": [
-        215,
-        55
-      ],
-      "flags": {
-        "collapsed": false,
-        "disabled": false
-      },
-      "order": 23,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "图像",
-          "name": "image",
-          "type": "IMAGE",
-          "link": 476
-        }
-      ],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            480
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            481
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "masquerade-nodes-comfyui",
-        "ver": "432cb4d146a391b387a0cd25ace824328b5b61cf",
-        "Node name for S&R": "Get Image Size",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.5.2"
-        },
-        "widget_ue_connectable": {}
-      }
-    },
-    {
       "id": 249,
       "type": "GH_MaskCropV2",
       "pos": [
@@ -620,7 +514,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 16,
+      "order": 17,
       "mode": 0,
       "inputs": [
         {
@@ -782,8 +676,8 @@
       "id": 250,
       "type": "图像缩放V2_孤海",
       "pos": [
-        5580,
-        2150
+        5590.125426857129,
+        2147.663381134274
       ],
       "size": [
         270,
@@ -792,7 +686,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 25,
+      "order": 26,
       "mode": 0,
       "inputs": [
         {
@@ -816,7 +710,7 @@
           "widget": {
             "name": "宽度"
           },
-          "link": 480
+          "link": 597
         },
         {
           "label": "高度",
@@ -825,7 +719,7 @@
           "widget": {
             "name": "高度"
           },
-          "link": 481
+          "link": 598
         },
         {
           "label": "缩放方法",
@@ -994,7 +888,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 36,
+      "order": 37,
       "mode": 0,
       "inputs": [
         {
@@ -1088,7 +982,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 28,
+      "order": 29,
       "mode": 0,
       "inputs": [
         {
@@ -1258,7 +1152,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 34,
+      "order": 35,
       "mode": 0,
       "inputs": [
         {
@@ -1310,7 +1204,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 31,
+      "order": 32,
       "mode": 0,
       "inputs": [
         {
@@ -1362,7 +1256,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 35,
+      "order": 36,
       "mode": 0,
       "inputs": [
         {
@@ -1414,7 +1308,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 30,
+      "order": 31,
       "mode": 0,
       "inputs": [
         {
@@ -1513,7 +1407,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 40,
+      "order": 41,
       "mode": 0,
       "inputs": [
         {
@@ -1562,12 +1456,12 @@
           {
             "name": "A",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_bptpk_00011_.png&type=temp&subfolder=&rand=0.7707537153537264"
+            "url": "/api/view?filename=rgthree.compare._temp_znxen_00003_.png&type=temp&subfolder=&rand=0.6577496591086923"
           },
           {
             "name": "B",
             "selected": true,
-            "url": "/api/view?filename=rgthree.compare._temp_bptpk_00012_.png&type=temp&subfolder=&rand=0.5030197403413676"
+            "url": "/api/view?filename=rgthree.compare._temp_znxen_00004_.png&type=temp&subfolder=&rand=0.617398838180273"
           }
         ]
       ],
@@ -1577,13 +1471,13 @@
             {
               "name": "A",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_bptpk_00011_.png&type=temp&subfolder=&rand=0.7707537153537264",
+              "url": "/api/view?filename=rgthree.compare._temp_znxen_00003_.png&type=temp&subfolder=&rand=0.6577496591086923",
               "img": {}
             },
             {
               "name": "B",
               "selected": true,
-              "url": "/api/view?filename=rgthree.compare._temp_bptpk_00012_.png&type=temp&subfolder=&rand=0.5030197403413676",
+              "url": "/api/view?filename=rgthree.compare._temp_znxen_00004_.png&type=temp&subfolder=&rand=0.617398838180273",
               "img": {}
             }
           ]
@@ -1604,7 +1498,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 14,
+      "order": 15,
       "mode": 0,
       "inputs": [
         {
@@ -1716,7 +1610,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 22,
+      "order": 23,
       "mode": 0,
       "inputs": [
         {
@@ -1780,7 +1674,7 @@
           "name": "图像",
           "type": "IMAGE",
           "links": [
-            383
+            593
           ]
         },
         {
@@ -1835,7 +1729,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 15,
+      "order": 16,
       "mode": 0,
       "inputs": [
         {
@@ -2034,11 +1928,11 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        663763126824566,
+        377707306903928,
         "randomize"
       ],
       "widgets_values_named": {
-        "noise_seed": 663763126824566,
+        "noise_seed": 377707306903928,
         "control_after_generate": "randomize"
       },
       "color": "#223",
@@ -2058,7 +1952,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 13,
+      "order": 14,
       "mode": 0,
       "inputs": [
         {
@@ -2154,7 +2048,7 @@
         "collapsed": false,
         "disabled": false
       },
-      "order": 33,
+      "order": 34,
       "mode": 0,
       "inputs": [
         {
@@ -2232,7 +2126,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 32,
+      "order": 33,
       "mode": 0,
       "inputs": [
         {
@@ -2357,7 +2251,7 @@
         565
       ],
       "flags": {},
-      "order": 21,
+      "order": 22,
       "mode": 0,
       "inputs": [
         {
@@ -2421,7 +2315,7 @@
         "collapsed": false,
         "disabled": false
       },
-      "order": 17,
+      "order": 18,
       "mode": 0,
       "inputs": [
         {
@@ -2737,15 +2631,15 @@
         "widget_ue_connectable": {},
         "guhaiPreserveAlpha": false,
         "guhaiOriginalFilename": "f420e31acfc57f7fe4bdf844545478a622c0860d20938a3e2cb90b17ad5aa919.png",
-        "guhaiImageValue": "clipspace/clipspace-painted-output-1792489152628__ghm-original-red-50-1-0-goohai.png [input]"
+        "guhaiImageValue": "clipspace/clipspace-painted-output-1796190072081__ghm-original-red-50-1-0-goohai.png [input]"
       },
       "widgets_values": [
-        "clipspace/clipspace-painted-output-1792489152628__ghm-original-red-50-1-0-goohai.png [input]",
+        "clipspace/clipspace-painted-output-1796190072081__ghm-original-red-50-1-0-goohai.png [input]",
         false,
         ""
       ],
       "widgets_values_named": {
-        "image": "clipspace/clipspace-painted-output-1792489152628__ghm-original-red-50-1-0-goohai.png [input]",
+        "image": "clipspace/clipspace-painted-output-1796190072081__ghm-original-red-50-1-0-goohai.png [input]",
         "保留透明通道": false,
         "crop": ""
       }
@@ -2828,7 +2722,7 @@
         80
       ],
       "flags": {},
-      "order": 38,
+      "order": 39,
       "mode": 0,
       "inputs": [
         {
@@ -2898,7 +2792,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 19,
+      "order": 20,
       "mode": 0,
       "inputs": [
         {
@@ -3006,7 +2900,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 20,
+      "order": 21,
       "mode": 0,
       "inputs": [
         {
@@ -3070,7 +2964,7 @@
           "name": "图像",
           "type": "IMAGE",
           "links": [
-            476
+            596
           ]
         },
         {
@@ -3125,7 +3019,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 27,
+      "order": 28,
       "mode": 0,
       "inputs": [
         {
@@ -3177,7 +3071,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 18,
+      "order": 19,
       "mode": 0,
       "inputs": [
         {
@@ -3237,7 +3131,7 @@
       "flags": {
         "disabled": false
       },
-      "order": 29,
+      "order": 30,
       "mode": 0,
       "inputs": [
         {
@@ -3408,7 +3302,7 @@
         "collapsed": false,
         "disabled": false
       },
-      "order": 39,
+      "order": 40,
       "mode": 0,
       "inputs": [
         {
@@ -3485,13 +3379,140 @@
         "Node name for S&R": "CR Prompt Text"
       },
       "widgets_values": [
-        "prompt"
+        ""
       ],
       "widgets_values_named": {
-        "prompt": "prompt"
+        "prompt": ""
       },
       "color": "#223",
       "bgcolor": "#335"
+    },
+    {
+      "id": 304,
+      "type": "Note",
+      "pos": [
+        -553.2988667555651,
+        2018.7245310331336
+      ],
+      "size": [
+        542.0176437981329,
+        217.64778716931414
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "工作流使用说明",
+      "properties": {},
+      "widgets_values": [
+        "1、清空提示词或禁用提示词节点即为移除工作模式，否则为局部重绘工作模式\n2、要移除图片中的部分元素时，使用图片加载节点中的遮罩模式圈出要移除的内容，注意如果想要为移除补充提示词是，不能再提示词节点中去写，而是要在 `Qwen Image 2.1 文本编码 GH`节点中进行补充\n"
+      ],
+      "widgets_values_named": {
+        "text": "1、清空提示词或禁用提示词节点即为移除工作模式，否则为局部重绘工作模式\n2、要移除图片中的部分元素时，使用图片加载节点中的遮罩模式圈出要移除的内容，注意如果想要为移除补充提示词是，不能再提示词节点中去写，而是要在 `Qwen Image 2.1 文本编码 GH`节点中进行补充\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 305,
+      "type": "GetImageSize",
+      "pos": [
+        4371.331366890519,
+        2655.06675386498
+      ],
+      "size": [
+        140,
+        66
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 593
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            594
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            595
+          ]
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "GetImageSize"
+      }
+    },
+    {
+      "id": 306,
+      "type": "GetImageSize",
+      "pos": [
+        5366.706820166915,
+        2098.3706289965085
+      ],
+      "size": [
+        140,
+        66
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 596
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            597
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            598
+          ]
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "GetImageSize"
+      }
     }
   ],
   "links": [
@@ -3528,30 +3549,6 @@
       "MASK"
     ],
     [
-      383,
-      207,
-      0,
-      208,
-      0,
-      "IMAGE"
-    ],
-    [
-      384,
-      208,
-      0,
-      209,
-      2,
-      "INT"
-    ],
-    [
-      385,
-      208,
-      1,
-      209,
-      3,
-      "INT"
-    ],
-    [
       401,
       201,
       2,
@@ -3584,14 +3581,6 @@
       "IMAGE"
     ],
     [
-      476,
-      247,
-      0,
-      248,
-      0,
-      "IMAGE"
-    ],
-    [
       478,
       249,
       1,
@@ -3606,22 +3595,6 @@
       250,
       1,
       "MASK"
-    ],
-    [
-      480,
-      248,
-      0,
-      250,
-      2,
-      "INT"
-    ],
-    [
-      481,
-      248,
-      1,
-      250,
-      3,
-      "INT"
     ],
     [
       483,
@@ -4030,6 +4003,54 @@
       260,
       0,
       "STRING"
+    ],
+    [
+      593,
+      207,
+      0,
+      305,
+      0,
+      "IMAGE"
+    ],
+    [
+      594,
+      305,
+      0,
+      209,
+      2,
+      "INT"
+    ],
+    [
+      595,
+      305,
+      1,
+      209,
+      3,
+      "INT"
+    ],
+    [
+      596,
+      247,
+      0,
+      306,
+      0,
+      "IMAGE"
+    ],
+    [
+      597,
+      306,
+      0,
+      250,
+      2,
+      "INT"
+    ],
+    [
+      598,
+      306,
+      1,
+      250,
+      3,
+      "INT"
     ]
   ],
   "groups": [
@@ -4141,10 +4162,10 @@
     ],
     "VHS_latentpreview": true,
     "ds": {
-      "scale": 0.964614964500004,
+      "scale": 0.87692269500001,
       "offset": [
-        -3863.5203868331673,
-        -2028.9635233403515
+        -1165.89335252435,
+        -2025.5843170170156
       ]
     },
     "gradientNodeSettings": {},
@@ -4154,7 +4175,12 @@
     "KKvideo_latentpreviewrate": 0,
     "pixaromaGroups": [],
     "VHS_latentpreviewrate": 0,
-    "frontendVersion": "1.57.1"
+    "frontendVersion": "1.59.15"
+  },
+  "extensions": {
+    "seed_widgets": {
+      "267": 0
+    }
   },
   "version": 0.4,
   "seed_widgets": {

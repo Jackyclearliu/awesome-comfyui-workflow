@@ -1,15 +1,71 @@
 {
-  "id": "e0ae31b0-6bd0-4d15-a1fa-573415e5c035",
+  "id": "be54d75a-235c-42eb-a92a-6b6659ba2b01",
   "revision": 0,
-  "last_node_id": 30,
-  "last_link_id": 35,
+  "last_node_id": 31,
+  "last_link_id": 39,
   "nodes": [
     {
       "id": 1,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        10558.70999764884,
+        2293.546294496834
+      ],
+      "size": [
+        461.32349270738723,
+        82
+      ],
+      "flags": {
+        "disabled": false
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "模型",
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "label": "模型",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.39.2",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "Qwen_image_2.1\\Qwen2.1 一致性无偏移_GH_V1.0.safetensors",
+        0.48
+      ],
+      "widgets_values_named": {
+        "lora_name": "Qwen_image_2.1\\Qwen2.1 一致性无偏移_GH_V1.0.safetensors",
+        "strength_model": 0.48
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 2,
       "type": "UNETLoader",
       "pos": [
-        972.4948400952113,
-        4302.363818617714
+        10556.998655139,
+        2155.5150271460716
       ],
       "size": [
         459.04409476906994,
@@ -54,11 +110,11 @@
       "bgcolor": "#535"
     },
     {
-      "id": 2,
+      "id": 3,
       "type": "Label (rgthree)",
       "pos": [
-        1670.1859725672718,
-        2725.220507187385
+        10512.40426377153,
+        1872.9712515918313
       ],
       "size": [
         2062.6875,
@@ -91,71 +147,15 @@
       "bgcolor": "#fff0"
     },
     {
-      "id": 3,
-      "type": "LoraLoaderModelOnly",
-      "pos": [
-        968.9306250240048,
-        4444.999450032927
-      ],
-      "size": [
-        461.32349270738723,
-        82
-      ],
-      "flags": {
-        "disabled": false
-      },
-      "order": 13,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "模型",
-          "name": "model",
-          "type": "MODEL",
-          "link": 1
-        }
-      ],
-      "outputs": [
-        {
-          "label": "模型",
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            11
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.39.2",
-        "Node name for S&R": "LoraLoaderModelOnly",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        },
-        "widget_ue_connectable": {}
-      },
-      "widgets_values": [
-        "Qwen_image_2.1\\Qwen2.1 一致性无偏移_GH_V1.0.safetensors",
-        0.48
-      ],
-      "widgets_values_named": {
-        "lora_name": "Qwen_image_2.1\\Qwen2.1 一致性无偏移_GH_V1.0.safetensors",
-        "strength_model": 0.48
-      },
-      "color": "#223",
-      "bgcolor": "#335"
-    },
-    {
       "id": 4,
       "type": "VAELoader",
       "pos": [
-        967.5393045153929,
-        4779.174061771404
+        10813.901512639331,
+        2426.5155935928824
       ],
       "size": [
-        465.880328220963,
-        63.79190849504174
+        210,
+        90.09876136712046
       ],
       "flags": {
         "disabled": false
@@ -168,8 +168,8 @@
           "name": "VAE",
           "type": "VAE",
           "links": [
-            19,
-            29
+            22,
+            33
           ]
         }
       ],
@@ -197,12 +197,12 @@
       "id": 5,
       "type": "CLIPLoader",
       "pos": [
-        965.0696639492277,
-        4602.563791059623
+        10559.46379141651,
+        2425.2677419507045
       ],
       "size": [
-        467.9376406087957,
-        114.84333106057304
+        238.13203420619084,
+        106
       ],
       "flags": {
         "disabled": false
@@ -216,7 +216,7 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            18
+            21
           ]
         }
       ],
@@ -232,12 +232,12 @@
         "widget_ue_connectable": {}
       },
       "widgets_values": [
-        "qwen3.5_9b_int8_convrot.safetensors",
+        "qwen3vl_8b_bf16.safetensors",
         "qwen_image",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "qwen3.5_9b_int8_convrot.safetensors",
+        "clip_name": "qwen3vl_8b_bf16.safetensors",
         "type": "qwen_image",
         "device": "default"
       },
@@ -248,8 +248,8 @@
       "id": 6,
       "type": "GoohaiUniversalSlider",
       "pos": [
-        894.8643554634007,
-        3923.2364740796916
+        10555.653169733847,
+        2593.825868178532
       ],
       "size": [
         465.94291536341916,
@@ -311,16 +311,15 @@
       "id": 7,
       "type": "GH_MaskCropV2",
       "pos": [
-        1438.8159954672271,
-        3337.519128877003
+        11044.854315560093,
+        2163.0347406316523
       ],
       "size": [
         228.58360698345132,
         291.68947259967354
       ],
       "flags": {
-        "disabled": false,
-        "collapsed": false
+        "disabled": false
       },
       "order": 14,
       "mode": 0,
@@ -425,7 +424,7 @@
           "name": "接缝",
           "type": "SEAM",
           "links": [
-            26
+            30
           ]
         },
         {
@@ -486,8 +485,8 @@
       "id": 8,
       "type": "图像缩放范围孤海",
       "pos": [
-        1420.599592449719,
-        3782.0760796703357
+        11059.385845960343,
+        2542.1760596614977
       ],
       "size": [
         232.80702747691885,
@@ -561,7 +560,7 @@
           "name": "图像",
           "type": "IMAGE",
           "links": [
-            16
+            20
           ]
         },
         {
@@ -604,12 +603,12 @@
       "id": 9,
       "type": "LoadImageGoohai",
       "pos": [
-        965.7744659705447,
-        3277.4082249521853
+        10562.404976514608,
+        2775.232081791625
       ],
       "size": [
-        395.24329234297363,
-        579.6328353898211
+        439.54621875839257,
+        742.0828018954076
       ],
       "flags": {
         "disabled": false
@@ -653,7 +652,7 @@
           "type": "IMAGE",
           "links": [
             2,
-            25
+            29
           ]
         },
         {
@@ -709,15 +708,15 @@
       "id": 10,
       "type": "easy showAnything",
       "pos": [
-        2062.9608380857258,
-        3213.076433459076
+        11026.709605617694,
+        2777.9083110382226
       ],
       "size": [
         319.6095430824482,
         330.4996535094467
       ],
       "flags": {},
-      "order": 24,
+      "order": 22,
       "mode": 0,
       "inputs": [
         {
@@ -732,7 +731,9 @@
         {
           "name": "output",
           "type": "*",
-          "links": []
+          "links": [
+            25
+          ]
         }
       ],
       "title": "最终提示词预览",
@@ -753,8 +754,8 @@
       "id": 11,
       "type": "Label (rgthree)",
       "pos": [
-        573.3689000142757,
-        2941.3540358336963
+        10116.839600982617,
+        2740.1559738339447
       ],
       "size": [
         339.302734375,
@@ -790,12 +791,12 @@
       "id": 12,
       "type": "图像缩放V2_孤海",
       "pos": [
-        1752.3732404799255,
-        3694.186121376199
+        11314.33071256068,
+        2167.885446724981
       ],
       "size": [
-        266.44835401692615,
-        389.8010530484108
+        237.03058717343447,
+        334
       ],
       "flags": {
         "disabled": false
@@ -914,21 +915,25 @@
           "name": "图像",
           "type": "IMAGE",
           "links": [
-            13,
-            20
+            16,
+            23
           ]
         },
         {
           "label": "宽度",
           "name": "宽度",
           "type": "INT",
-          "links": []
+          "links": [
+            26
+          ]
         },
         {
           "label": "高度",
           "name": "高度",
           "type": "INT",
-          "links": []
+          "links": [
+            27
+          ]
         },
         {
           "label": "遮罩",
@@ -986,33 +991,192 @@
     },
     {
       "id": 13,
+      "type": "ComfySwitchNode",
+      "pos": [
+        11029.085792742624,
+        3164.4749533503727
+      ],
+      "size": [
+        319.27263113690674,
+        78
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "shape": 7,
+          "type": "STRING",
+          "link": 11
+        },
+        {
+          "name": "on_true",
+          "shape": 7,
+          "type": "STRING",
+          "link": 12
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "STRING",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "title": "提示词优化（开/关）",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.36.0",
+        "Node name for S&R": "ComfySwitchNode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        false
+      ],
+      "widgets_values_named": {
+        "switch": false
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 14,
+      "type": "LoadImage",
+      "pos": [
+        10126.393259343677,
+        2980.766336390615
+      ],
+      "size": [
+        333.0280839289097,
+        555.1158365231599
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            13
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.36.0",
+        "Node name for S&R": "LoadImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        },
+        "guhaiImageValue": "QW21-20261104162418_00001_.png"
+      },
+      "widgets_values": [
+        "QW21-20261104162418_00001_.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "QW21-20261104162418_00001_.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 15,
+      "type": "ImageScaleToTotalPixels",
+      "pos": [
+        10214.600812124194,
+        2943.719368343106
+      ],
+      "size": [
+        232.77557449057394,
+        106
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 15,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            17,
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.33.0",
+        "Node name for S&R": "ImageScaleToTotalPixels"
+      },
+      "widgets_values": [
+        "lanczos",
+        1,
+        32
+      ],
+      "widgets_values_named": {
+        "upscale_method": "lanczos",
+        "megapixels": 1,
+        "resolution_steps": 32
+      },
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 16,
       "type": "BasicGuider",
       "pos": [
-        2010.3577237635197,
-        4618.884462327386
+        11363.502935563374,
+        2614.6460178001144
       ],
       "size": [
         215,
         50
       ],
       "flags": {
-        "collapsed": false,
+        "collapsed": true,
         "disabled": false
       },
-      "order": 23,
+      "order": 24,
       "mode": 0,
       "inputs": [
         {
           "label": "模型",
           "name": "model",
           "type": "MODEL",
-          "link": 11
+          "link": 14
         },
         {
           "label": "条件",
           "name": "conditioning",
           "type": "CONDITIONING",
-          "link": 12
+          "link": 15
         }
       ],
       "outputs": [
@@ -1021,7 +1185,7 @@
           "name": "GUIDER",
           "type": "GUIDER",
           "links": [
-            32
+            36
           ]
         }
       ],
@@ -1038,15 +1202,15 @@
       }
     },
     {
-      "id": 14,
+      "id": 17,
       "type": "QwenImagePromptOptimizer",
       "pos": [
-        1743.3179788192672,
-        3080.909510891213
+        11367.958665194205,
+        2762.2533361131264
       ],
       "size": [
-        269.94725442899033,
-        518.2005769561472
+        253.9850365651755,
+        469.07534850339925
       ],
       "flags": {
         "collapsed": false,
@@ -1060,14 +1224,14 @@
           "name": "图像_01",
           "shape": 7,
           "type": "IMAGE",
-          "link": 13
+          "link": 16
         },
         {
           "label": "图像 2",
           "name": "图像_02",
           "shape": 7,
           "type": "IMAGE",
-          "link": 14
+          "link": 17
         },
         {
           "label": "图像 3",
@@ -1090,7 +1254,7 @@
           "widget": {
             "name": "用户提示词"
           },
-          "link": null
+          "link": 18
         },
         {
           "label": "文生图模型",
@@ -1171,7 +1335,7 @@
           "name": "prompt",
           "type": "STRING",
           "links": [
-            23
+            12
           ]
         },
         {
@@ -1203,9 +1367,9 @@
       },
       "widgets_values": [
         "",
-        "Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
-        "Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
-        "Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
         "自动",
         false,
         666,
@@ -1214,9 +1378,9 @@
       ],
       "widgets_values_named": {
         "用户提示词": "",
-        "文生图模型": "Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
-        "图生图模型": "Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
-        "视觉模型": "Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
+        "文生图模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
+        "图生图模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
+        "视觉模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
         "输出语言": "自动",
         "透明背景": false,
         "种子值": 666,
@@ -1227,18 +1391,70 @@
       "bgcolor": "#3d3956"
     },
     {
-      "id": 15,
+      "id": 18,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        11024.870825011794,
+        3297.6622037261295
+      ],
+      "size": [
+        603.8771552799233,
+        217.2986694595944
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            11,
+            18
+          ]
+        }
+      ],
+      "title": "重绘提示词",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "enableTabs": false,
+        "tabWidth": 65,
+        "tabXOffset": 10,
+        "hasSecondTab": false,
+        "secondTabText": "Send Back",
+        "secondTabOffset": 80,
+        "secondTabWidth": 65,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.7",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "将图中的产品换成苹果，状态与当前的梨一致"
+      ],
+      "widgets_values_named": {
+        "value": "将图中的产品换成苹果，状态与当前的梨一致"
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 19,
       "type": "RandomNoise",
       "pos": [
-        1910.9971547309294,
-        4448.085844215356
+        11364.837975741235,
+        2672.071892213372
       ],
       "size": [
         314.8308942621534,
         82
       ],
       "flags": {
-        "collapsed": false,
+        "collapsed": true,
         "disabled": false
       },
       "order": 16,
@@ -1250,7 +1466,7 @@
           "widget": {
             "name": "noise_seed"
           },
-          "link": 15
+          "link": 19
         }
       ],
       "outputs": [
@@ -1259,7 +1475,7 @@
           "name": "NOISE",
           "type": "NOISE",
           "links": [
-            31
+            35
           ]
         }
       ],
@@ -1284,18 +1500,18 @@
       }
     },
     {
-      "id": 16,
+      "id": 20,
       "type": "GetImageSize",
       "pos": [
-        1427.5226771592377,
-        4054.104537729874
+        11358.303217930128,
+        2559.8907613353904
       ],
       "size": [
         210.23938487642135,
         66
       ],
       "flags": {
-        "collapsed": false
+        "collapsed": true
       },
       "order": 18,
       "mode": 0,
@@ -1304,7 +1520,7 @@
           "label": "图像",
           "name": "image",
           "type": "IMAGE",
-          "link": 16
+          "link": 20
         }
       ],
       "outputs": [
@@ -1337,111 +1553,11 @@
       }
     },
     {
-      "id": 17,
-      "type": "LoadImage",
-      "pos": [
-        575.1890013226861,
-        3271.5701017168717
-      ],
-      "size": [
-        333.0280839289097,
-        555.1158365231599
-      ],
-      "flags": {},
-      "order": 7,
-      "mode": 4,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            17
-          ]
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": []
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.36.0",
-        "Node name for S&R": "LoadImage",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        },
-        "guhaiImageValue": "QW21-20261104162418_00001_.png"
-      },
-      "widgets_values": [
-        "QW21-20261104162418_00001_.png",
-        "image"
-      ],
-      "widgets_values_named": {
-        "image": "QW21-20261104162418_00001_.png",
-        "upload": "image"
-      }
-    },
-    {
-      "id": 18,
-      "type": "ImageScaleToTotalPixels",
-      "pos": [
-        662.2797384437912,
-        3108.326825586319
-      ],
-      "size": [
-        232.77557449057394,
-        106
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 15,
-      "mode": 4,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 17
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            14,
-            21
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.33.0",
-        "Node name for S&R": "ImageScaleToTotalPixels"
-      },
-      "widgets_values": [
-        "lanczos",
-        1,
-        32
-      ],
-      "widgets_values_named": {
-        "upscale_method": "lanczos",
-        "megapixels": 1,
-        "resolution_steps": 32
-      },
-      "color": "#233",
-      "bgcolor": "#355"
-    },
-    {
-      "id": 19,
+      "id": 21,
       "type": "TextEncodeQwenImage21GH",
       "pos": [
-        2336.3901368908514,
-        3592.7270099939606
+        11584.512865306919,
+        2168.7781939509123
       ],
       "size": [
         288.5153631882422,
@@ -1450,21 +1566,21 @@
       "flags": {
         "disabled": false
       },
-      "order": 21,
+      "order": 23,
       "mode": 0,
       "inputs": [
         {
           "label": "clip",
           "name": "clip",
           "type": "CLIP",
-          "link": 18
+          "link": 21
         },
         {
           "label": "vae",
           "name": "vae",
           "shape": 7,
           "type": "VAE",
-          "link": 19
+          "link": 22
         },
         {
           "label": "mask",
@@ -1478,14 +1594,14 @@
           "name": "image_01",
           "shape": 7,
           "type": "IMAGE",
-          "link": 20
+          "link": 23
         },
         {
           "label": "图像 2",
           "name": "image_02",
           "shape": 7,
           "type": "IMAGE",
-          "link": 21
+          "link": 24
         },
         {
           "label": "图像 3",
@@ -1501,7 +1617,7 @@
           "widget": {
             "name": "prompt"
           },
-          "link": null
+          "link": 25
         },
         {
           "label": "negative_prompt",
@@ -1519,7 +1635,7 @@
           "widget": {
             "name": "latent_width"
           },
-          "link": null
+          "link": 26
         },
         {
           "label": "latent_height",
@@ -1528,7 +1644,7 @@
           "widget": {
             "name": "latent_height"
           },
-          "link": null
+          "link": 27
         },
         {
           "label": "mode",
@@ -1555,7 +1671,7 @@
           "name": "positive",
           "type": "CONDITIONING",
           "links": [
-            12
+            15
           ]
         },
         {
@@ -1569,7 +1685,7 @@
           "name": "latent",
           "type": "LATENT",
           "links": [
-            35
+            39
           ]
         },
         {
@@ -1612,121 +1728,11 @@
       }
     },
     {
-      "id": 20,
-      "type": "ComfySwitchNode",
-      "pos": [
-        2064.1140784263002,
-        3039.811307894314
-      ],
-      "size": [
-        319.27263113690674,
-        78
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 22,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "on_false",
-          "shape": 7,
-          "type": "STRING",
-          "link": 22
-        },
-        {
-          "name": "on_true",
-          "shape": 7,
-          "type": "STRING",
-          "link": 23
-        }
-      ],
-      "outputs": [
-        {
-          "name": "output",
-          "type": "STRING",
-          "links": [
-            6
-          ]
-        }
-      ],
-      "title": "提示词优化（开/关）",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.36.0",
-        "Node name for S&R": "ComfySwitchNode",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        false
-      ],
-      "widgets_values_named": {
-        "switch": false
-      },
-      "color": "#432",
-      "bgcolor": "#653"
-    },
-    {
-      "id": 21,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        975.9994614061168,
-        3005.7703756134456
-      ],
-      "size": [
-        603.8771552799233,
-        217.2986694595944
-      ],
-      "flags": {},
-      "order": 8,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            22
-          ]
-        }
-      ],
-      "title": "重绘提示词",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.16.3",
-        "Node name for S&R": "PrimitiveStringMultiline",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65,
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.7",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "将图中的产品换成苹果，状态与当前的梨一致"
-      ],
-      "widgets_values_named": {
-        "value": "将图中的产品换成苹果，状态与当前的梨一致"
-      },
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
       "id": 22,
       "type": "Image Comparer (rgthree)",
       "pos": [
-        2706.2456811755815,
-        4403.273291702971
+        11660.893294640802,
+        2785.655662339459
       ],
       "size": [
         411.11531218549226,
@@ -1743,14 +1749,14 @@
           "label": "图像_A",
           "name": "image_a",
           "type": "IMAGE",
-          "link": 24
+          "link": 28
         },
         {
           "dir": 3,
           "label": "图像_B",
           "name": "image_b",
           "type": "IMAGE",
-          "link": 25
+          "link": 29
         }
       ],
       "outputs": [
@@ -1814,15 +1820,15 @@
       }
     },
     {
-      "id": 23,
-      "type": "Seed (rgthree)",
+      "id": 24,
+      "type": "Fast Groups Bypasser (rgthree)",
       "pos": [
-        1497.5409007925234,
-        4219.975634134863
+        10115.060353390301,
+        3635.283982261688
       ],
       "size": [
-        313.0173553051156,
-        169.88638457658627
+        355.0454345185699,
+        58
       ],
       "flags": {},
       "order": 9,
@@ -1830,49 +1836,28 @@
       "inputs": [],
       "outputs": [
         {
-          "dir": 4,
-          "label": "随机种",
-          "name": "SEED",
-          "shape": 3,
-          "type": "INT",
-          "links": [
-            15
-          ]
+          "label": "可选连接",
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": []
         }
       ],
       "properties": {
-        "cnr_id": "rgthree-comfy",
-        "ver": "8ff50e4521881eca1fe26aec9615fc9362474931",
-        "randomMax": 1125899906842624,
-        "randomMin": 0,
-        "aux_id": "rgthree/rgthree-comfy",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        -1,
-        "",
-        "",
-        ""
-      ],
-      "widgets_values_named": {
-        "seed": -1,
-        "🎲 Randomize Each Time": "",
-        "🎲 New Fixed Random": "",
-        "USE_LAST_SEED": ""
-      },
-      "color": "#432",
-      "bgcolor": "#653"
+        "matchColors": "",
+        "matchTitle": "image-02",
+        "showNav": true,
+        "showAllGraphs": true,
+        "sort": "position",
+        "customSortAlphabet": "",
+        "toggleRestriction": "default"
+      }
     },
     {
-      "id": 24,
+      "id": 25,
       "type": "GH_CropRestore",
       "pos": [
-        2333.427958625605,
-        4945.531990026233
+        11907.587997544226,
+        2524.864776327203
       ],
       "size": [
         294.57313451853406,
@@ -1888,13 +1873,13 @@
           "label": "接缝",
           "name": "接缝",
           "type": "SEAM",
-          "link": 26
+          "link": 30
         },
         {
           "label": "裁剪图像",
           "name": "裁剪图像",
           "type": "IMAGE",
-          "link": 27
+          "link": 31
         },
         {
           "label": "裁剪遮罩",
@@ -1935,8 +1920,8 @@
           "name": "图像",
           "type": "IMAGE",
           "links": [
-            24,
-            30
+            28,
+            34
           ]
         }
       ],
@@ -1963,11 +1948,11 @@
       }
     },
     {
-      "id": 25,
+      "id": 26,
       "type": "ManualSigmas",
       "pos": [
-        2006.093577078698,
-        4865.313275156727
+        11911.78845168303,
+        2466.919018792013
       ],
       "size": [
         673.5457989774768,
@@ -1985,7 +1970,7 @@
           "name": "SIGMAS",
           "type": "SIGMAS",
           "links": [
-            34
+            38
           ]
         }
       ],
@@ -2007,11 +1992,11 @@
       }
     },
     {
-      "id": 26,
+      "id": 27,
       "type": "KSamplerSelect",
       "pos": [
-        1964.8005737391359,
-        4730.145711550198
+        11908.51278444785,
+        2339.3399039019346
       ],
       "size": [
         289.5776225247555,
@@ -2030,7 +2015,7 @@
           "name": "SAMPLER",
           "type": "SAMPLER",
           "links": [
-            33
+            37
           ]
         }
       ],
@@ -2053,18 +2038,72 @@
       }
     },
     {
-      "id": 27,
-      "type": "VAEDecode",
+      "id": 28,
+      "type": "Seed (rgthree)",
       "pos": [
-        2338.6848099063513,
-        4820.125055757924
+        11900.813989251565,
+        2154.390261863925
       ],
       "size": [
-        278.60543062368396,
-        53.963102899812725
+        290.6819246440517,
+        130
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "dir": 4,
+          "label": "随机种",
+          "name": "SEED",
+          "shape": 3,
+          "type": "INT",
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "8ff50e4521881eca1fe26aec9615fc9362474931",
+        "randomMax": 1125899906842624,
+        "randomMin": 0,
+        "aux_id": "rgthree/rgthree-comfy",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        -1,
+        "",
+        "",
+        ""
+      ],
+      "widgets_values_named": {
+        "seed": -1,
+        "🎲 Randomize Each Time": "",
+        "🎲 New Fixed Random": "",
+        "USE_LAST_SEED": ""
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 29,
+      "type": "VAEDecode",
+      "pos": [
+        12086.829646819127,
+        2465.9443582061367
+      ],
+      "size": [
+        210,
+        50
       ],
       "flags": {
-        "collapsed": false,
+        "collapsed": true,
         "disabled": false
       },
       "order": 26,
@@ -2074,13 +2113,13 @@
           "label": "Latent",
           "name": "samples",
           "type": "LATENT",
-          "link": 28
+          "link": 32
         },
         {
           "label": "VAE",
           "name": "vae",
           "type": "VAE",
-          "link": 29
+          "link": 33
         }
       ],
       "outputs": [
@@ -2089,7 +2128,7 @@
           "name": "IMAGE",
           "type": "IMAGE",
           "links": [
-            27
+            31
           ]
         }
       ],
@@ -2106,11 +2145,11 @@
       }
     },
     {
-      "id": 28,
+      "id": 30,
       "type": "SaveImage",
       "pos": [
-        3170.5028365719313,
-        4399.812534540352
+        12091.893435088128,
+        2781.024306831324
       ],
       "size": [
         434.6239470860128,
@@ -2127,7 +2166,7 @@
           "label": "图像",
           "name": "images",
           "type": "IMAGE",
-          "link": 30
+          "link": 34
         }
       ],
       "outputs": [
@@ -2161,44 +2200,11 @@
       }
     },
     {
-      "id": 29,
-      "type": "Fast Groups Bypasser (rgthree)",
-      "pos": [
-        523.8962924978214,
-        3909.9888555996235
-      ],
-      "size": [
-        355.0454345185699,
-        58
-      ],
-      "flags": {},
-      "order": 12,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "label": "可选连接",
-          "name": "OPT_CONNECTION",
-          "type": "*",
-          "links": []
-        }
-      ],
-      "properties": {
-        "matchColors": "",
-        "matchTitle": "image-02",
-        "showNav": true,
-        "showAllGraphs": true,
-        "sort": "position",
-        "customSortAlphabet": "",
-        "toggleRestriction": "default"
-      }
-    },
-    {
-      "id": 30,
+      "id": 31,
       "type": "SamplerCustomAdvanced",
       "pos": [
-        2336.565400790361,
-        4209.855016538933
+        12249.098191505653,
+        2150.556290414361
       ],
       "size": [
         269.94526361233784,
@@ -2214,31 +2220,31 @@
           "label": "噪波生成",
           "name": "noise",
           "type": "NOISE",
-          "link": 31
+          "link": 35
         },
         {
           "label": "引导",
           "name": "guider",
           "type": "GUIDER",
-          "link": 32
+          "link": 36
         },
         {
           "label": "采样器",
           "name": "sampler",
           "type": "SAMPLER",
-          "link": 33
+          "link": 37
         },
         {
           "label": "Sigmas",
           "name": "sigmas",
           "type": "SIGMAS",
-          "link": 34
+          "link": 38
         },
         {
           "label": "Latent",
           "name": "latent_image",
           "type": "LATENT",
-          "link": 35
+          "link": 39
         }
       ],
       "outputs": [
@@ -2247,7 +2253,7 @@
           "name": "output",
           "type": "LATENT",
           "links": [
-            28
+            32
           ]
         },
         {
@@ -2273,9 +2279,9 @@
   "links": [
     [
       1,
-      1,
+      2,
       0,
-      3,
+      1,
       0,
       "MODEL"
     ],
@@ -2313,7 +2319,7 @@
     ],
     [
       6,
-      20,
+      13,
       0,
       10,
       0,
@@ -2337,7 +2343,7 @@
     ],
     [
       9,
-      16,
+      20,
       0,
       12,
       2,
@@ -2345,7 +2351,7 @@
     ],
     [
       10,
-      16,
+      20,
       1,
       12,
       3,
@@ -2353,118 +2359,150 @@
     ],
     [
       11,
-      3,
+      18,
       0,
       13,
+      0,
+      "STRING"
+    ],
+    [
+      12,
+      17,
+      0,
+      13,
+      1,
+      "STRING"
+    ],
+    [
+      13,
+      14,
+      0,
+      15,
+      0,
+      "IMAGE"
+    ],
+    [
+      14,
+      1,
+      0,
+      16,
       0,
       "MODEL"
     ],
     [
-      12,
-      19,
+      15,
+      21,
       0,
-      13,
+      16,
       1,
       "CONDITIONING"
     ],
     [
-      13,
+      16,
       12,
       0,
-      14,
+      17,
       0,
       "IMAGE"
     ],
     [
-      14,
-      18,
+      17,
+      15,
       0,
-      14,
+      17,
       1,
       "IMAGE"
     ],
     [
-      15,
-      23,
+      18,
+      18,
       0,
-      15,
+      17,
+      4,
+      "STRING"
+    ],
+    [
+      19,
+      28,
+      0,
+      19,
       0,
       "INT"
     ],
     [
-      16,
+      20,
       8,
       0,
-      16,
+      20,
       0,
       "IMAGE"
     ],
     [
-      17,
-      17,
-      0,
-      18,
-      0,
-      "IMAGE"
-    ],
-    [
-      18,
+      21,
       5,
       0,
-      19,
+      21,
       0,
       "CLIP"
     ],
     [
-      19,
+      22,
       4,
       0,
-      19,
+      21,
       1,
       "VAE"
     ],
     [
-      20,
+      23,
       12,
       0,
-      19,
+      21,
       3,
       "IMAGE"
     ],
     [
-      21,
-      18,
+      24,
+      15,
       0,
-      19,
+      21,
       4,
       "IMAGE"
     ],
     [
-      22,
+      25,
+      10,
+      0,
       21,
-      0,
-      20,
-      0,
+      6,
       "STRING"
     ],
     [
-      23,
-      14,
-      0,
-      20,
+      26,
+      12,
       1,
-      "STRING"
+      21,
+      8,
+      "INT"
     ],
     [
-      24,
-      24,
+      27,
+      12,
+      2,
+      21,
+      9,
+      "INT"
+    ],
+    [
+      28,
+      25,
       0,
       22,
       0,
       "IMAGE"
     ],
     [
-      25,
+      29,
       9,
       0,
       22,
@@ -2472,82 +2510,82 @@
       "IMAGE"
     ],
     [
-      26,
+      30,
       7,
       0,
-      24,
+      25,
       0,
       "SEAM"
     ],
     [
-      27,
-      27,
+      31,
+      29,
       0,
-      24,
+      25,
       1,
       "IMAGE"
     ],
     [
-      28,
-      30,
+      32,
+      31,
       0,
-      27,
+      29,
       0,
       "LATENT"
     ],
     [
-      29,
+      33,
       4,
       0,
-      27,
+      29,
       1,
       "VAE"
-    ],
-    [
-      30,
-      24,
-      0,
-      28,
-      0,
-      "IMAGE"
-    ],
-    [
-      31,
-      15,
-      0,
-      30,
-      0,
-      "NOISE"
-    ],
-    [
-      32,
-      13,
-      0,
-      30,
-      1,
-      "GUIDER"
-    ],
-    [
-      33,
-      26,
-      0,
-      30,
-      2,
-      "SAMPLER"
     ],
     [
       34,
       25,
       0,
       30,
-      3,
-      "SIGMAS"
+      0,
+      "IMAGE"
     ],
     [
       35,
       19,
+      0,
+      31,
+      0,
+      "NOISE"
+    ],
+    [
+      36,
+      16,
+      0,
+      31,
+      1,
+      "GUIDER"
+    ],
+    [
+      37,
+      27,
+      0,
+      31,
       2,
-      30,
+      "SAMPLER"
+    ],
+    [
+      38,
+      26,
+      0,
+      31,
+      3,
+      "SIGMAS"
+    ],
+    [
+      39,
+      21,
+      2,
+      31,
       4,
       "LATENT"
     ]
@@ -2557,22 +2595,22 @@
       "id": 1,
       "title": "image-02",
       "bounding": [
-        564.0721856632738,
-        3030.3099406942397,
-        357.49527158732417,
-        828.7115984313191
+        10116.393259343677,
+        2865.702483451024,
+        353.0280839289097,
+        680.1796894627496
       ],
       "color": "#3f789e",
       "flags": {}
     },
     {
       "id": 2,
-      "title": "模型加载",
+      "title": "Qwen2.1-turbo-9步-局部重绘",
       "bounding": [
-        955.0696639492277,
-        4201.895686474983,
-        488.3499687871281,
-        651.0702837914646
+        10529.192419654935,
+        2049.1309222305717,
+        2062.384421319295,
+        1656.807086827724
       ],
       "color": "#3f789e",
       "flags": {}
@@ -2581,17 +2619,17 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.5214308163623147,
+      "scale": 0.7400249944258994,
       "offset": [
-        802.0283209341312,
-        -2637.161918157357
+        -8994.529219794465,
+        -2084.829844735178
       ]
     },
-    "frontendVersion": "1.57.1"
+    "frontendVersion": "1.59.15"
   },
   "version": 0.4,
   "seed_widgets": {
-    "15": 0,
-    "23": 0
+    "19": 0,
+    "28": 0
   }
 }

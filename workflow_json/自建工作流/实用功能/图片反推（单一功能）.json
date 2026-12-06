@@ -1,0 +1,419 @@
+{
+  "id": "62f26e57-6ada-40f8-bc07-b4dbe80004e6",
+  "revision": 0,
+  "last_node_id": 4,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "GoohaiDisplayAny",
+      "pos": [
+        3093.7821254618607,
+        2680.0718867362557
+      ],
+      "size": [
+        550,
+        460
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "字符串",
+          "name": "Any",
+          "shape": 7,
+          "type": "STRING",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "label": "字符串",
+          "name": "Any",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "aux_id": "goohai/Goohaitools-comfyui",
+        "ver": "83abca47fa10d47a1ffd0c7cb62b7fa2a9dc0ddc",
+        "Node name for S&R": "GoohaiDisplayAny",
+        "gh_font_size": 16,
+        "gh_font_color": "#8693a2",
+        "gh_text_style_customized": true,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {}
+        },
+        "gh_display_preview": {
+          "type": "STRING",
+          "text": "画面中央展示了一件完整的女装时尚造型，主体为一名成年女性模特，以正面全身视角呈现，身体略微侧转以突出服装的立体剪裁。模特拥有修长身材，皮肤白皙，头部被裁去，因此面部特征、发型和表情不可见。她站立于浅灰色渐变背景前，双脚并拢略微分开，姿态端庄，整体构图居中且对称感较强。服装为一件白色改良式旗袍连衣裙，面料带有细腻的光泽和暗纹提花效果，表面可见浅灰色花卉与枝叶图案，质地类似丝绸或缎面。旗袍为高领设计，领口边缘以黑色包边勾勒，前襟在颈部下方开有一个水滴形镂空，边缘同样为黑色滚边，形成视觉焦点。肩部为露肩设计，两侧配有可拆卸的长喇叭袖，袖口宽大呈圆筒状展开，袖身同样为白色底配浅色花卉暗纹，并以黑色滚边收口。袖子上方靠近肩部的位置各有一个黑色盘扣装饰，并垂下黑色流苏，流苏细长且自然下垂。旗袍前襟从领口延伸至腰部有多组黑色盘扣，排列整齐，与黑色滚边相呼应。裙身贴合身形，腰部收束明显，裙摆前侧有高开衩设计，左侧开衩较高，露出模特腿部及白色蕾丝边连裤袜。开衩边缘以黑色滚边装饰，内衬为白色，与外层面料协调。模特穿着白色连裤袜，袜口在大腿处有蕾丝花边装饰，脚上搭配白色厚底高跟鞋，鞋型为浅口单带设计，鞋跟高而细，鞋底较厚，整体材质光滑反光。背景为纯净的浅灰色到白色渐变，地面与背景过渡柔和，无明显环境细节，营造出简约的影棚展示氛围。光线柔和均匀，来自正面略偏上方，使服装的缎面光泽、黑色滚边和花卉暗纹清晰可见，整体色调以白色、浅灰和黑色为主，风格优雅、精致且具有现代东方时尚感。",
+          "images": [],
+          "audio": [],
+          "video": []
+        }
+      },
+      "widgets_values": [
+        "STRING"
+      ],
+      "widgets_values_named": {
+        "gh_input_type": "STRING"
+      }
+    },
+    {
+      "id": 2,
+      "type": "QwenImagePromptOptimizer",
+      "pos": [
+        2677.011217117279,
+        2676.9325893925015
+      ],
+      "size": [
+        390,
+        460
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "图像 1",
+          "name": "图像_01",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "label": "用户提示词",
+          "name": "用户提示词",
+          "type": "STRING",
+          "widget": {
+            "name": "用户提示词"
+          },
+          "link": 2
+        },
+        {
+          "label": "文生图模型",
+          "name": "文生图模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "文生图模型"
+          },
+          "link": null
+        },
+        {
+          "label": "图生图模型",
+          "name": "图生图模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "图生图模型"
+          },
+          "link": null
+        },
+        {
+          "label": "视觉模型",
+          "name": "视觉模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "视觉模型"
+          },
+          "link": null
+        },
+        {
+          "label": "输出语言",
+          "name": "输出语言",
+          "type": "COMBO",
+          "widget": {
+            "name": "输出语言"
+          },
+          "link": null
+        },
+        {
+          "label": "透明背景",
+          "name": "透明背景",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "透明背景"
+          },
+          "link": null
+        },
+        {
+          "label": "种子值",
+          "name": "种子值",
+          "type": "INT",
+          "widget": {
+            "name": "种子值"
+          },
+          "link": null
+        },
+        {
+          "label": "种子模式",
+          "name": "种子模式",
+          "type": "COMBO",
+          "widget": {
+            "name": "种子模式"
+          },
+          "link": null
+        },
+        {
+          "label": "卸载模型",
+          "name": "卸载模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "卸载模型"
+          },
+          "link": null
+        },
+        {
+          "label": "图像 2",
+          "name": "图像_02",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "skill",
+          "name": "自定义skill",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "prompt",
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        },
+        {
+          "label": "json",
+          "name": "json",
+          "type": "STRING",
+          "links": []
+        },
+        {
+          "label": "是否反推",
+          "name": "是否反推",
+          "type": "BOOLEAN",
+          "links": []
+        }
+      ],
+      "properties": {
+        "aux_id": "goohai/Goohaitools-comfyui",
+        "ver": "83abca47fa10d47a1ffd0c7cb62b7fa2a9dc0ddc",
+        "Node name for S&R": "QwenImagePromptOptimizer",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "goohai_last_executed_seed_mode": "随机",
+        "widget_ue_connectable": {
+          "用户提示词": true
+        }
+      },
+      "widgets_values": [
+        "",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
+        "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
+        "自动",
+        false,
+        2998437571,
+        "随机",
+        "自动"
+      ],
+      "widgets_values_named": {
+        "用户提示词": "",
+        "文生图模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-T2I.Q5_K_S.gguf",
+        "图生图模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.Q5_K_S.gguf",
+        "视觉模型": "Qwen-Image-2-1-PE\\Qwen-Image-2.1-PE-I2I.mmproj-bf16.gguf",
+        "输出语言": "自动",
+        "透明背景": false,
+        "种子值": 2998437571,
+        "种子模式": "随机",
+        "卸载模型": "自动"
+      },
+      "color": "#514d6a",
+      "bgcolor": "#3d3956"
+    },
+    {
+      "id": 3,
+      "type": "CR Prompt Text",
+      "pos": [
+        2074.381135523605,
+        2798.37329684224
+      ],
+      "size": [
+        436.3747606649667,
+        414.4900974219149
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        },
+        {
+          "name": "show_help",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "title": "提示词",
+      "properties": {
+        "cnr_id": "ComfyUI_Comfyroll_CustomNodes",
+        "ver": "d78b780ae43fcf8c6b7c6505e6ffb4584281ceca",
+        "Node name for S&R": "CR Prompt Text"
+      },
+      "widgets_values": [
+        ""
+      ],
+      "widgets_values_named": {
+        "prompt": ""
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 4,
+      "type": "LoadImageGoohai",
+      "pos": [
+        1599.9951867285972,
+        2678.636423468881
+      ],
+      "size": [
+        440,
+        540
+      ],
+      "flags": {
+        "disabled": false
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "links": [
+            3
+          ]
+        },
+        {
+          "name": "遮罩",
+          "type": "MASK",
+          "links": []
+        },
+        {
+          "name": "文件名",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "properties": {
+        "aux_id": "goohai/Goohaitools-comfyui",
+        "ver": "83abca47fa10d47a1ffd0c7cb62b7fa2a9dc0ddc",
+        "Node name for S&R": "LoadImageGoohai",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "guhaiImageValue": "反推测试.jpg",
+        "guhaiPreserveAlpha": false,
+        "guhaiMaskOutputState": {
+          "mode": "original",
+          "color": "red",
+          "opacity": 50,
+          "fill": true,
+          "inverted": false
+        }
+      },
+      "widgets_values": [
+        "反推测试.jpg",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "image": "反推测试.jpg",
+        "保留透明通道": false,
+        "crop": ""
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      1,
+      0,
+      "STRING"
+    ],
+    [
+      3,
+      4,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      3,
+      0,
+      2,
+      1,
+      "STRING"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "图像反推",
+      "bounding": [
+        2667.011217117279,
+        2606.9325893925015,
+        1009.0468474302625,
+        673.3672581136461
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "图像加载和提示词补充",
+      "bounding": [
+        1589.9951867285972,
+        2608.636423468881,
+        930.7607094599744,
+        620
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.0610764609501278,
+      "offset": [
+        -1581.4396970237945,
+        -2415.954907479616
+      ]
+    },
+    "frontendVersion": "1.59.15"
+  },
+  "version": 0.4,
+  "seed_widgets": {}
+}

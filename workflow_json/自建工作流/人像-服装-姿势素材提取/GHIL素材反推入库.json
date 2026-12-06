@@ -1,0 +1,1092 @@
+{
+  "id": "0e6cbcfc-fc6a-48c4-b820-e09692eac489",
+  "revision": 0,
+  "last_node_id": 6,
+  "last_link_id": 7,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "Note",
+      "pos": [
+        100,
+        130
+      ],
+      "size": [
+        140,
+        60
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "GHIL 素材反推入库\n\n【用途】把已提取好的人像/发型/服装/姿势素材图，自动反推元数据并写入 my 库（data/img/thumbs 三件套，缩略图由入库节点自动生成）\n\n【用法】\n1. LoadImage 选择一张已提取好的素材图\n2. 入库节点选择「类型」和「分类」（分类可下拉选已有；选「＋ 新建分类…」后输入新名）\n3. 按类型把「Goohai 元数据解析」的三个输出连到入库节点：\n   服装→costume_title/keywords/english，发型→hair_*，人像→portrait_*，姿势→pose_*（姿势还可连 姿势视角/景别）\n4. 点运行。反推提示词无需按类型修改——模型会自己判断素材类型与画风\n\n【模型】默认 Qwen3.5-4B（快）；主模型可换 Qwen3.8-27B（更准更慢）\n【注意】入库节点「允许入库」关闭时只预览不入库，适合先检查反推质量"
+      ],
+      "widgets_values_named": {
+        "text": "GHIL 素材反推入库\n\n【用途】把已提取好的人像/发型/服装/姿势素材图，自动反推元数据并写入 my 库（data/img/thumbs 三件套，缩略图由入库节点自动生成）\n\n【用法】\n1. LoadImage 选择一张已提取好的素材图\n2. 入库节点选择「类型」和「分类」（分类可下拉选已有；选「＋ 新建分类…」后输入新名）\n3. 按类型把「Goohai 元数据解析」的三个输出连到入库节点：\n   服装→costume_title/keywords/english，发型→hair_*，人像→portrait_*，姿势→pose_*（姿势还可连 姿势视角/景别）\n4. 点运行。反推提示词无需按类型修改——模型会自己判断素材类型与画风\n\n【模型】默认 Qwen3.5-4B（快）；主模型可换 Qwen3.8-27B（更准更慢）\n【注意】入库节点「允许入库」关闭时只预览不入库，适合先检查反推质量"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 2,
+      "type": "LoadImage",
+      "pos": [
+        100,
+        320
+      ],
+      "size": [
+        282.798828125,
+        102
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "choose file to upload",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2,
+            3
+          ]
+        },
+        {
+          "localized_name": "MASK",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.46.0",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "20261115-moxian-watermark-INKLINE-ink-1200x400.png",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "20261115-moxian-watermark-INKLINE-ink-1200x400.png",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 3,
+      "type": "QwenTE_ModelLoader",
+      "pos": [
+        100,
+        552
+      ],
+      "size": [
+        270,
+        322
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "模型系列",
+          "name": "模型系列",
+          "type": "COMBO",
+          "widget": {
+            "name": "模型系列"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "主模型",
+          "name": "主模型",
+          "type": "COMBO",
+          "widget": {
+            "name": "主模型"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "视觉投影mmproj",
+          "name": "视觉投影mmproj",
+          "type": "COMBO",
+          "widget": {
+            "name": "视觉投影mmproj"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "启用思考",
+          "name": "启用思考",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "启用思考"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "保留历史think",
+          "name": "保留历史think",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "保留历史think"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "上下文长度",
+          "name": "上下文长度",
+          "type": "INT",
+          "widget": {
+            "name": "上下文长度"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "GPU层数",
+          "name": "GPU层数",
+          "type": "INT",
+          "widget": {
+            "name": "GPU层数"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "KV缓存K类型",
+          "name": "KV缓存K类型",
+          "type": "COMBO",
+          "widget": {
+            "name": "KV缓存K类型"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "KV缓存V类型",
+          "name": "KV缓存V类型",
+          "type": "COMBO",
+          "widget": {
+            "name": "KV缓存V类型"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "MoE专家上CPU",
+          "name": "MoE专家上CPU",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "MoE专家上CPU"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "前N层专家上CPU",
+          "name": "前N层专家上CPU",
+          "type": "INT",
+          "widget": {
+            "name": "前N层专家上CPU"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "Qwen3.8推理强度",
+          "name": "Qwen3.8推理强度",
+          "type": "COMBO",
+          "widget": {
+            "name": "Qwen3.8推理强度"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "qwen模型",
+          "name": "qwen模型",
+          "type": "QWENLLAMA",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Jackyclearliu/ComfyUI-llama-cpp_vlm",
+        "ver": "45cbb17af2332c8e4ebe81c170d32217302cd0bf",
+        "Node name for S&R": "QwenTE_ModelLoader"
+      },
+      "widgets_values": [
+        "Qwen3.5-VL",
+        "Q35-4B-G-UD\\Qwen3.5-4B-UD-Q8_K_XL.gguf",
+        "Q35-4B-G-UD\\mmproj-Qwen3.5-4B-BF16.gguf",
+        false,
+        false,
+        8192,
+        -1,
+        "默认(F16)",
+        "默认(F16)",
+        false,
+        0,
+        "high"
+      ],
+      "widgets_values_named": {
+        "模型系列": "Qwen3.5-VL",
+        "主模型": "Q35-4B-G-UD/Qwen3.5-4B-UD-Q8_K_XL.gguf",
+        "视觉投影mmproj": "Q35-4B-G-UD/mmproj-Qwen3.5-4B-BF16.gguf",
+        "启用思考": false,
+        "保留历史think": false,
+        "上下文长度": 8192,
+        "GPU层数": -1,
+        "KV缓存K类型": "默认(F16)",
+        "KV缓存V类型": "默认(F16)",
+        "MoE专家上CPU": false,
+        "前N层专家上CPU": 0,
+        "Qwen3.8推理强度": "high"
+      }
+    },
+    {
+      "id": 4,
+      "type": "QwenTE_ImageInfer",
+      "pos": [
+        482.798828125,
+        130
+      ],
+      "size": [
+        400,
+        638
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "qwen模型",
+          "name": "qwen模型",
+          "type": "QWENLLAMA",
+          "link": 1
+        },
+        {
+          "localized_name": "图片",
+          "name": "图片",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 2
+        },
+        {
+          "localized_name": "图片2",
+          "name": "图片2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片3",
+          "name": "图片3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片4",
+          "name": "图片4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片5",
+          "name": "图片5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片6",
+          "name": "图片6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片7",
+          "name": "图片7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "图片8",
+          "name": "图片8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "输入模式",
+          "name": "输入模式",
+          "type": "COMBO",
+          "widget": {
+            "name": "输入模式"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "提示词",
+          "name": "提示词",
+          "type": "STRING",
+          "widget": {
+            "name": "提示词"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "系统提示词",
+          "name": "系统提示词",
+          "type": "STRING",
+          "widget": {
+            "name": "系统提示词"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "最多帧数",
+          "name": "最多帧数",
+          "type": "INT",
+          "widget": {
+            "name": "最多帧数"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "最大边长",
+          "name": "最大边长",
+          "type": "INT",
+          "widget": {
+            "name": "最大边长"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "最大生成token",
+          "name": "最大生成token",
+          "type": "INT",
+          "widget": {
+            "name": "最大生成token"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "温度",
+          "name": "温度",
+          "type": "FLOAT",
+          "widget": {
+            "name": "温度"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "top_p",
+          "name": "top_p",
+          "type": "FLOAT",
+          "widget": {
+            "name": "top_p"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "top_k",
+          "name": "top_k",
+          "type": "INT",
+          "widget": {
+            "name": "top_k"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "重复惩罚",
+          "name": "重复惩罚",
+          "type": "FLOAT",
+          "widget": {
+            "name": "重复惩罚"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "频率惩罚",
+          "name": "频率惩罚",
+          "type": "FLOAT",
+          "widget": {
+            "name": "频率惩罚"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "存在惩罚",
+          "name": "存在惩罚",
+          "type": "FLOAT",
+          "widget": {
+            "name": "存在惩罚"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "输出think块",
+          "name": "输出think块",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "输出think块"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "生成后自动卸载模型",
+          "name": "生成后自动卸载模型",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "生成后自动卸载模型"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "文本",
+          "name": "文本",
+          "type": "STRING",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Jackyclearliu/ComfyUI-llama-cpp_vlm",
+        "ver": "45cbb17af2332c8e4ebe81c170d32217302cd0bf",
+        "Node name for S&R": "QwenTE_ImageInfer"
+      },
+      "widgets_values": [
+        "图片",
+        "这是一张已抠取完成的单人素材图（类型为服装、发型、人像或姿势中的一种）。\n请判断它属于哪种素材类型，只填写该类型对应的字段（其余类型字段全部留空字符串或空数组）；\n同时判断画风填入 style（写实填 realistic，二次元/动漫填 anime）。\n严格输出单个 JSON 对象：\n{\"style\":\"realistic 或 anime\",\n\"costume\":{\"title\":\"服装简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖形制、颜色、纹样、材质、风格\"],\"english_keywords\":[\"对应英文关键词\"]},\n\"hair\":{\"title\":\"发型简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖发色、长度、卷度、造型、风格\"],\"english_keywords\":[]},\n\"portrait\":{\"title\":\"人像简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖性别年龄感、脸型、五官、表情、妆容、气质、风格\"],\"english_keywords\":[]},\n\"pose\":{\"title\":\"姿势简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖动作、体态、朝向、手脚位置、场景氛围\"],\"english_keywords\":[],\"angle\":\"视角，如正面/侧面/背面\",\"shot\":\"景别，如全身/半身/特写\"}}",
+        "你是素材库元数据标注助手。你只输出一个 JSON 对象，不输出任何解释、markdown 代码块或其他文字。",
+        24,
+        1024,
+        4096,
+        0.7,
+        0.9,
+        20,
+        1,
+        0,
+        0,
+        0,
+        "randomize",
+        false,
+        true
+      ],
+      "widgets_values_named": {
+        "输入模式": "图片",
+        "提示词": "这是一张已抠取完成的单人素材图（类型为服装、发型、人像或姿势中的一种）。\n请判断它属于哪种素材类型，只填写该类型对应的字段（其余类型字段全部留空字符串或空数组）；\n同时判断画风填入 style（写实填 realistic，二次元/动漫填 anime）。\n严格输出单个 JSON 对象：\n{\"style\":\"realistic 或 anime\",\n\"costume\":{\"title\":\"服装简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖形制、颜色、纹样、材质、风格\"],\"english_keywords\":[\"对应英文关键词\"]},\n\"hair\":{\"title\":\"发型简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖发色、长度、卷度、造型、风格\"],\"english_keywords\":[]},\n\"portrait\":{\"title\":\"人像简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖性别年龄感、脸型、五官、表情、妆容、气质、风格\"],\"english_keywords\":[]},\n\"pose\":{\"title\":\"姿势简短名称，8字以内\",\"keywords\":[\"中文关键词8~14个，涵盖动作、体态、朝向、手脚位置、场景氛围\"],\"english_keywords\":[],\"angle\":\"视角，如正面/侧面/背面\",\"shot\":\"景别，如全身/半身/特写\"}}",
+        "系统提示词": "你是素材库元数据标注助手。你只输出一个 JSON 对象，不输出任何解释、markdown 代码块或其他文字。",
+        "最多帧数": 24,
+        "最大边长": 1024,
+        "最大生成token": 4096,
+        "温度": 0.7,
+        "top_p": 0.9,
+        "top_k": 20,
+        "重复惩罚": 1,
+        "频率惩罚": 0,
+        "存在惩罚": 0,
+        "seed": 0,
+        "control_after_generate": "randomize",
+        "输出think块": false,
+        "生成后自动卸载模型": true
+      }
+    },
+    {
+      "id": 5,
+      "type": "GoohaiMetadataExtract",
+      "pos": [
+        982.798828125,
+        130
+      ],
+      "size": [
+        353.556640625,
+        738
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "VLM原始JSON",
+          "name": "raw_json",
+          "type": "STRING",
+          "link": 4
+        },
+        {
+          "localized_name": "风格模式",
+          "name": "style_mode",
+          "type": "COMBO",
+          "widget": {
+            "name": "style_mode"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜style",
+          "name": "style",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "style"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜costume.title",
+          "name": "costume_title",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "costume_title"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜costume.keywords",
+          "name": "costume_keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "costume_keywords"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜costume.english_keywords",
+          "name": "costume_english",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "costume_english"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜hair.title",
+          "name": "hair_title",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "hair_title"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜hair.keywords",
+          "name": "hair_keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "hair_keywords"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜hair.english_keywords",
+          "name": "hair_english",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "hair_english"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜portrait.title",
+          "name": "portrait_title",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "portrait_title"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜portrait.keywords",
+          "name": "portrait_keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "portrait_keywords"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜portrait.english_keywords",
+          "name": "portrait_english",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "portrait_english"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜pose.title",
+          "name": "pose_title",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "pose_title"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜pose.keywords",
+          "name": "pose_keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "pose_keywords"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜pose.english_keywords",
+          "name": "pose_english",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "pose_english"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜pose.angle",
+          "name": "pose_angle",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "pose_angle"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "覆盖｜pose.shot",
+          "name": "pose_shot",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "pose_shot"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "style",
+          "name": "style",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "is_anime",
+          "name": "is_anime",
+          "type": "BOOLEAN",
+          "links": null
+        },
+        {
+          "localized_name": "costume_title",
+          "name": "costume_title",
+          "type": "STRING",
+          "links": [
+            5
+          ]
+        },
+        {
+          "localized_name": "costume_keywords",
+          "name": "costume_keywords",
+          "type": "STRING",
+          "links": [
+            6
+          ]
+        },
+        {
+          "localized_name": "costume_english",
+          "name": "costume_english",
+          "type": "STRING",
+          "links": [
+            7
+          ]
+        },
+        {
+          "localized_name": "hair_title",
+          "name": "hair_title",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "hair_keywords",
+          "name": "hair_keywords",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "hair_english",
+          "name": "hair_english",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "portrait_title",
+          "name": "portrait_title",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "portrait_keywords",
+          "name": "portrait_keywords",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "portrait_english",
+          "name": "portrait_english",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "pose_title",
+          "name": "pose_title",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "pose_keywords",
+          "name": "pose_keywords",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "pose_english",
+          "name": "pose_english",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "pose_angle",
+          "name": "pose_angle",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "pose_shot",
+          "name": "pose_shot",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "status",
+          "name": "status",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "Jackyclearliu/Goohai-ImageLibrary-Comfyui",
+        "ver": "9cf2101194dcd4d31d76dd6dd9e652da369dc5f4",
+        "Node name for S&R": "GoohaiMetadataExtract"
+      },
+      "widgets_values": [
+        "自动",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "widgets_values_named": {
+        "style_mode": "自动",
+        "style": "",
+        "costume_title": "",
+        "costume_keywords": "",
+        "costume_english": "",
+        "hair_title": "",
+        "hair_keywords": "",
+        "hair_english": "",
+        "portrait_title": "",
+        "portrait_keywords": "",
+        "portrait_english": "",
+        "pose_title": "",
+        "pose_keywords": "",
+        "pose_english": "",
+        "pose_angle": "",
+        "pose_shot": ""
+      }
+    },
+    {
+      "id": 6,
+      "type": "GoohaiImportMaterial",
+      "pos": [
+        1436.35546875,
+        130
+      ],
+      "size": [
+        270,
+        270
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "图像",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 3
+        },
+        {
+          "localized_name": "类型",
+          "name": "image_type",
+          "type": "COMBO",
+          "widget": {
+            "name": "image_type"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "分类",
+          "name": "category",
+          "type": "COMBO",
+          "widget": {
+            "name": "category"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "标题",
+          "name": "title",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "title"
+          },
+          "link": 5
+        },
+        {
+          "localized_name": "关键词",
+          "name": "keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "keywords"
+          },
+          "link": 6
+        },
+        {
+          "localized_name": "英文关键词",
+          "name": "english_keywords",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "english_keywords"
+          },
+          "link": 7
+        },
+        {
+          "localized_name": "允许入库",
+          "name": "enabled",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "enabled"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "姿势视角",
+          "name": "angle",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "angle"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "已 AI 补全",
+          "name": "ai_completed",
+          "shape": 7,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "ai_completed"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "景别",
+          "name": "shot",
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "shot"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "id",
+          "name": "id",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "localized_name": "prompt",
+          "name": "prompt",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "aux_id": "Jackyclearliu/Goohai-ImageLibrary-Comfyui",
+        "ver": "9cf2101194dcd4d31d76dd6dd9e652da369dc5f4",
+        "Node name for S&R": "GoohaiImportMaterial"
+      },
+      "widgets_values": [
+        "服装",
+        "",
+        "",
+        "",
+        "",
+        true,
+        "",
+        false,
+        ""
+      ],
+      "widgets_values_named": {
+        "image_type": "服装",
+        "category": "",
+        "title": "",
+        "keywords": "",
+        "english_keywords": "",
+        "enabled": false,
+        "angle": "",
+        "ai_completed": false,
+        "shot": ""
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      3,
+      0,
+      4,
+      0,
+      "QWENLLAMA"
+    ],
+    [
+      2,
+      2,
+      0,
+      4,
+      1,
+      "IMAGE"
+    ],
+    [
+      3,
+      2,
+      0,
+      6,
+      0,
+      "IMAGE"
+    ],
+    [
+      4,
+      4,
+      0,
+      5,
+      0,
+      "STRING"
+    ],
+    [
+      5,
+      5,
+      2,
+      6,
+      3,
+      "STRING"
+    ],
+    [
+      6,
+      5,
+      3,
+      6,
+      4,
+      "STRING"
+    ],
+    [
+      7,
+      5,
+      4,
+      6,
+      5,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.412292769524619,
+      "offset": [
+        1609.9030601100676,
+        -1877.8694064709227
+      ]
+    }
+  },
+  "extensions": {
+    "seed_widgets": {
+      "12": 0
+    }
+  },
+  "version": 0.4
+}

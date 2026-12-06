@@ -2,7 +2,7 @@
   "id": "16273505-0941-460a-a0fb-b2675c614fc5",
   "revision": 0,
   "last_node_id": 329,
-  "last_link_id": 740,
+  "last_link_id": 744,
   "nodes": [
     {
       "id": 39,
@@ -590,7 +590,7 @@
         "image": "f71f980dde3",
         "random_categories": "{\"category\":\"\"}",
         "crop": "",
-        "去人像图库选择 · 全部人像 · 1501张": "",
+        "去人像图库选择 · 全部人像 · 1499张": "",
         "ghil_browser": ""
       },
       "color": "#647c6c"
@@ -693,8 +693,8 @@
       "id": 314,
       "type": "GoohaiDisplayAny",
       "pos": [
-        1769.0574688129877,
-        2615.784380537704
+        1788.7544217788643,
+        2620.9678148556013
       ],
       "size": [
         440,
@@ -1056,7 +1056,7 @@
         "state": {
           "lastGroupId": 21,
           "lastNodeId": 329,
-          "lastLinkId": 740,
+          "lastLinkId": 744,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -1236,7 +1236,7 @@
               365
             ],
             "flags": {},
-            "order": 6,
+            "order": 3,
             "mode": 0,
             "inputs": [
               {
@@ -1386,7 +1386,7 @@
                 "name": "MODEL",
                 "type": "MODEL",
                 "links": [
-                  680
+                  744
                 ]
               }
             ],
@@ -1466,7 +1466,7 @@
               30
             ],
             "flags": {},
-            "order": 7,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -1509,7 +1509,7 @@
               30
             ],
             "flags": {},
-            "order": 8,
+            "order": 5,
             "mode": 0,
             "inputs": [
               {
@@ -1552,7 +1552,7 @@
               460
             ],
             "flags": {},
-            "order": 9,
+            "order": 6,
             "mode": 0,
             "inputs": [
               {
@@ -1773,7 +1773,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 10,
+            "order": 7,
             "mode": 0,
             "inputs": [
               {
@@ -1832,7 +1832,7 @@
               30
             ],
             "flags": {},
-            "order": 11,
+            "order": 8,
             "mode": 0,
             "inputs": [
               {
@@ -1874,7 +1874,7 @@
               30
             ],
             "flags": {},
-            "order": 12,
+            "order": 9,
             "mode": 0,
             "inputs": [
               {
@@ -1916,7 +1916,7 @@
               30
             ],
             "flags": {},
-            "order": 13,
+            "order": 10,
             "mode": 0,
             "inputs": [
               {
@@ -1960,7 +1960,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 14,
+            "order": 11,
             "mode": 0,
             "inputs": [
               {
@@ -2041,7 +2041,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 15,
+            "order": 12,
             "mode": 0,
             "inputs": [
               {
@@ -2089,240 +2089,6 @@
             }
           },
           {
-            "id": 310,
-            "type": "QwenImage21SageAttentionT8",
-            "pos": [
-              3200,
-              2125
-            ],
-            "size": [
-              280,
-              60
-            ],
-            "flags": {},
-            "order": 3,
-            "mode": 0,
-            "inputs": [
-              {
-                "label": "model",
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "link": 680
-              },
-              {
-                "label": "backend_mode",
-                "localized_name": "backend_mode",
-                "name": "backend_mode",
-                "shape": 7,
-                "type": "COMBO",
-                "widget": {
-                  "name": "backend_mode"
-                },
-                "link": null
-              }
-            ],
-            "outputs": [
-              {
-                "label": "MODEL",
-                "localized_name": "MODEL",
-                "name": "MODEL",
-                "type": "MODEL",
-                "links": [
-                  681
-                ]
-              }
-            ],
-            "properties": {
-              "Node name for S&R": "QwenImage21SageAttentionT8",
-              "ue_properties": {
-                "widget_ue_connectable": {},
-                "input_ue_unconnectable": {},
-                "version": "7.8"
-              },
-              "widget_ue_connectable": {
-                "backend_mode": true
-              }
-            },
-            "widgets_values": [
-              "sage_kitchen"
-            ],
-            "widgets_values_named": {
-              "backend_mode": "sage_kitchen"
-            }
-          },
-          {
-            "id": 311,
-            "type": "QwenImage21BlockCacheT8",
-            "pos": [
-              3200,
-              2255
-            ],
-            "size": [
-              280,
-              280
-            ],
-            "flags": {},
-            "order": 4,
-            "mode": 0,
-            "inputs": [
-              {
-                "label": "model",
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "link": 681
-              },
-              {
-                "label": "residual_diff_threshold",
-                "localized_name": "residual_diff_threshold",
-                "name": "residual_diff_threshold",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "residual_diff_threshold"
-                },
-                "link": null
-              },
-              {
-                "label": "start_percent",
-                "localized_name": "start_percent",
-                "name": "start_percent",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "start_percent"
-                },
-                "link": null
-              },
-              {
-                "label": "end_percent",
-                "localized_name": "end_percent",
-                "name": "end_percent",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "end_percent"
-                },
-                "link": null
-              },
-              {
-                "label": "max_consecutive_hits",
-                "localized_name": "max_consecutive_hits",
-                "name": "max_consecutive_hits",
-                "type": "INT",
-                "widget": {
-                  "name": "max_consecutive_hits"
-                },
-                "link": null
-              },
-              {
-                "label": "cache_device",
-                "localized_name": "cache_device",
-                "name": "cache_device",
-                "type": "COMBO",
-                "widget": {
-                  "name": "cache_device"
-                },
-                "link": null
-              },
-              {
-                "label": "metric_stride",
-                "localized_name": "metric_stride",
-                "name": "metric_stride",
-                "type": "INT",
-                "widget": {
-                  "name": "metric_stride"
-                },
-                "link": null
-              },
-              {
-                "label": "max_cache_mb",
-                "localized_name": "max_cache_mb",
-                "name": "max_cache_mb",
-                "type": "INT",
-                "widget": {
-                  "name": "max_cache_mb"
-                },
-                "link": null
-              },
-              {
-                "label": "threshold_mode",
-                "localized_name": "threshold_mode",
-                "name": "threshold_mode",
-                "shape": 7,
-                "type": "COMBO",
-                "widget": {
-                  "name": "threshold_mode"
-                },
-                "link": null
-              },
-              {
-                "label": "split_ratio",
-                "localized_name": "split_ratio",
-                "name": "split_ratio",
-                "shape": 7,
-                "type": "FLOAT",
-                "widget": {
-                  "name": "split_ratio"
-                },
-                "link": null
-              },
-              {
-                "label": "late_threshold",
-                "localized_name": "late_threshold",
-                "name": "late_threshold",
-                "shape": 7,
-                "type": "FLOAT",
-                "widget": {
-                  "name": "late_threshold"
-                },
-                "link": null
-              }
-            ],
-            "outputs": [
-              {
-                "label": "MODEL",
-                "localized_name": "MODEL",
-                "name": "MODEL",
-                "type": "MODEL",
-                "links": [
-                  691
-                ]
-              }
-            ],
-            "properties": {
-              "Node name for S&R": "QwenImage21BlockCacheT8",
-              "ue_properties": {
-                "widget_ue_connectable": {},
-                "input_ue_unconnectable": {},
-                "version": "7.8"
-              },
-              "widget_ue_connectable": {}
-            },
-            "widgets_values": [
-              0.08,
-              0.1,
-              0.85,
-              2,
-              "cpu",
-              8,
-              1024,
-              "constant",
-              0.5,
-              0.03
-            ],
-            "widgets_values_named": {
-              "residual_diff_threshold": 0.08,
-              "start_percent": 0.1,
-              "end_percent": 0.85,
-              "max_consecutive_hits": 2,
-              "cache_device": "cpu",
-              "metric_stride": 8,
-              "max_cache_mb": 1024,
-              "threshold_mode": "constant",
-              "split_ratio": 0.5,
-              "late_threshold": 0.03
-            }
-          },
-          {
             "id": 315,
             "type": "GoohaiAnyExists",
             "pos": [
@@ -2336,7 +2102,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 16,
+            "order": 13,
             "mode": 0,
             "inputs": [
               {
@@ -2397,7 +2163,7 @@
             "flags": {
               "collapsed": true
             },
-            "order": 17,
+            "order": 14,
             "mode": 0,
             "inputs": [
               {
@@ -2493,15 +2259,15 @@
             "id": 317,
             "type": "TextEncodeQwenImage21GH",
             "pos": [
-              3495,
-              2120
+              3351.534443439149,
+              2127.0326257845136
             ],
             "size": [
               280,
               480
             ],
             "flags": {},
-            "order": 18,
+            "order": 15,
             "mode": 0,
             "inputs": [
               {
@@ -2704,15 +2470,15 @@
             "id": 318,
             "type": "VAEDecode",
             "pos": [
-              3785,
-              2220
+              3792.860134718776,
+              2256.6803061952987
             ],
             "size": [
               270,
               50
             ],
             "flags": {},
-            "order": 19,
+            "order": 16,
             "mode": 0,
             "inputs": [
               {
@@ -2765,7 +2531,7 @@
               50
             ],
             "flags": {},
-            "order": 20,
+            "order": 17,
             "mode": 0,
             "inputs": [
               {
@@ -2807,226 +2573,18 @@
             }
           },
           {
-            "id": 320,
-            "type": "QwenImage21SpectrumT8",
-            "pos": [
-              3785,
-              2310
-            ],
-            "size": [
-              270,
-              330
-            ],
-            "flags": {},
-            "order": 5,
-            "mode": 0,
-            "inputs": [
-              {
-                "label": "model",
-                "localized_name": "model",
-                "name": "model",
-                "type": "MODEL",
-                "link": 691
-              },
-              {
-                "label": "history",
-                "localized_name": "history",
-                "name": "history",
-                "type": "INT",
-                "widget": {
-                  "name": "history"
-                },
-                "link": null
-              },
-              {
-                "label": "degree",
-                "localized_name": "degree",
-                "name": "degree",
-                "type": "INT",
-                "widget": {
-                  "name": "degree"
-                },
-                "link": null
-              },
-              {
-                "label": "ridge",
-                "localized_name": "ridge",
-                "name": "ridge",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "ridge"
-                },
-                "link": null
-              },
-              {
-                "label": "guard_threshold",
-                "localized_name": "guard_threshold",
-                "name": "guard_threshold",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "guard_threshold"
-                },
-                "link": null
-              },
-              {
-                "label": "start_percent",
-                "localized_name": "start_percent",
-                "name": "start_percent",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "start_percent"
-                },
-                "link": null
-              },
-              {
-                "label": "end_percent",
-                "localized_name": "end_percent",
-                "name": "end_percent",
-                "type": "FLOAT",
-                "widget": {
-                  "name": "end_percent"
-                },
-                "link": null
-              },
-              {
-                "label": "max_consecutive_hits",
-                "localized_name": "max_consecutive_hits",
-                "name": "max_consecutive_hits",
-                "type": "INT",
-                "widget": {
-                  "name": "max_consecutive_hits"
-                },
-                "link": null
-              },
-              {
-                "label": "cache_device",
-                "localized_name": "cache_device",
-                "name": "cache_device",
-                "type": "COMBO",
-                "widget": {
-                  "name": "cache_device"
-                },
-                "link": null
-              },
-              {
-                "label": "max_cache_mb",
-                "localized_name": "max_cache_mb",
-                "name": "max_cache_mb",
-                "type": "INT",
-                "widget": {
-                  "name": "max_cache_mb"
-                },
-                "link": null
-              },
-              {
-                "label": "threshold_mode",
-                "localized_name": "threshold_mode",
-                "name": "threshold_mode",
-                "shape": 7,
-                "type": "COMBO",
-                "widget": {
-                  "name": "threshold_mode"
-                },
-                "link": null
-              },
-              {
-                "label": "split_ratio",
-                "localized_name": "split_ratio",
-                "name": "split_ratio",
-                "shape": 7,
-                "type": "FLOAT",
-                "widget": {
-                  "name": "split_ratio"
-                },
-                "link": null
-              },
-              {
-                "label": "late_threshold",
-                "localized_name": "late_threshold",
-                "name": "late_threshold",
-                "shape": 7,
-                "type": "FLOAT",
-                "widget": {
-                  "name": "late_threshold"
-                },
-                "link": null
-              }
-            ],
-            "outputs": [
-              {
-                "label": "MODEL",
-                "localized_name": "MODEL",
-                "name": "MODEL",
-                "type": "MODEL",
-                "links": [
-                  692
-                ]
-              }
-            ],
-            "properties": {
-              "Node name for S&R": "QwenImage21SpectrumT8",
-              "ue_properties": {
-                "widget_ue_connectable": {},
-                "input_ue_unconnectable": {},
-                "version": "7.8"
-              },
-              "widget_ue_connectable": {
-                "late_threshold": true,
-                "max_consecutive_hits": true,
-                "cache_device": true,
-                "threshold_mode": true,
-                "degree": true,
-                "start_percent": true,
-                "history": true,
-                "max_cache_mb": true,
-                "ridge": true,
-                "end_percent": true,
-                "split_ratio": true,
-                "guard_threshold": true
-              }
-            },
-            "widgets_values": [
-              4,
-              2,
-              0.01,
-              0.25,
-              0.15,
-              0.85,
-              1,
-              "cpu",
-              1024,
-              "constant",
-              0.5,
-              0.08
-            ],
-            "widgets_values_named": {
-              "history": 4,
-              "degree": 2,
-              "ridge": 0.01,
-              "guard_threshold": 0.25,
-              "start_percent": 0.15,
-              "end_percent": 0.85,
-              "max_consecutive_hits": 1,
-              "cache_device": "cpu",
-              "max_cache_mb": 1024,
-              "threshold_mode": "constant",
-              "split_ratio": 0.5,
-              "late_threshold": 0.08
-            }
-          },
-          {
             "id": 321,
             "type": "KSampler",
             "pos": [
-              4095,
-              2120
+              4074.913067231974,
+              2106.8998780799
             ],
             "size": [
               270,
               650
             ],
             "flags": {},
-            "order": 21,
+            "order": 18,
             "mode": 0,
             "inputs": [
               {
@@ -3034,7 +2592,7 @@
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "link": 692
+                "link": 744
               },
               {
                 "label": "正面条件",
@@ -3153,22 +2711,6 @@
             "type": "STRING"
           },
           {
-            "id": 680,
-            "origin_id": 301,
-            "origin_slot": 0,
-            "target_id": 310,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 681,
-            "origin_id": 310,
-            "origin_slot": 0,
-            "target_id": 311,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
             "id": 684,
             "origin_id": 306,
             "origin_slot": 1,
@@ -3223,22 +2765,6 @@
             "target_id": 319,
             "target_slot": 1,
             "type": "QWEN_IMAGE_21_GH_RESTORE_INFO"
-          },
-          {
-            "id": 691,
-            "origin_id": 311,
-            "origin_slot": 0,
-            "target_id": 320,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 692,
-            "origin_id": 320,
-            "origin_slot": 0,
-            "target_id": 321,
-            "target_slot": 0,
-            "type": "MODEL"
           },
           {
             "id": 693,
@@ -3471,6 +2997,14 @@
             "target_id": 305,
             "target_slot": 6,
             "type": "STRING"
+          },
+          {
+            "id": 744,
+            "origin_id": 301,
+            "origin_slot": 0,
+            "target_id": 321,
+            "target_slot": 0,
+            "type": "MODEL"
           }
         ],
         "extra": {
@@ -3497,12 +3031,12 @@
     "KKvideo_latentpreviewrate": 0,
     "pixaromaGroups": [],
     "VHS_latentpreviewrate": 0,
-    "frontendVersion": "1.57.1",
+    "frontendVersion": "1.59.15",
     "ds": {
-      "scale": 0.5445000000000061,
+      "scale": 0.6588450000000075,
       "offset": [
-        1052.1515320957408,
-        -1590.0959729464485
+        661.9652489995862,
+        -1828.6093963413236
       ]
     }
   },
